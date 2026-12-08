@@ -1,0 +1,680 @@
+{
+  "results": [
+    {
+      "tool": "catalog",
+      "caseName": "tools count = 26",
+      "pass": true,
+      "detail": "26 tools"
+    },
+    {
+      "tool": "emi-calculator",
+      "caseName": "known EMI ~₹13,215.07",
+      "pass": true,
+      "detail": "got 13215.07"
+    },
+    {
+      "tool": "emi-calculator",
+      "caseName": "negative principal rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "emi-calculator",
+      "caseName": "zero principal rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "gst-calculator",
+      "caseName": "add 1000@18% GST=180",
+      "pass": true,
+      "detail": "got 180"
+    },
+    {
+      "tool": "gst-calculator",
+      "caseName": "intra-state CGST+SGST",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "gst-calculator",
+      "caseName": "remove 1180@18% base=1000",
+      "pass": true,
+      "detail": "got 1000"
+    },
+    {
+      "tool": "gst-calculator",
+      "caseName": "inter-state IGST",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "gst-calculator",
+      "caseName": "negative amount rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "percentage-calculator",
+      "caseName": "20% of 150",
+      "pass": true,
+      "detail": "20% of 150 = 30"
+    },
+    {
+      "tool": "percentage-calculator",
+      "caseName": "invalid input message",
+      "pass": true,
+      "detail": "Enter a valid percentage."
+    },
+    {
+      "tool": "discount-calculator",
+      "caseName": "15% off 1000 → 850",
+      "pass": true,
+      "detail": "got 850"
+    },
+    {
+      "tool": "interest-calculator",
+      "caseName": "SI 10k@5%×2y = 1000",
+      "pass": true,
+      "detail": "got 1000"
+    },
+    {
+      "tool": "compound-interest-calculator",
+      "caseName": "CI 10k@10%×2 = 12100",
+      "pass": true,
+      "detail": "got 12100"
+    },
+    {
+      "tool": "loan-calculator",
+      "caseName": "loan payment > 0",
+      "pass": true,
+      "detail": "payment=11122.22"
+    },
+    {
+      "tool": "bmi-calculator",
+      "caseName": "70kg/175cm ≈ 22.9",
+      "pass": true,
+      "detail": "got 22.9"
+    },
+    {
+      "tool": "age-calculator",
+      "caseName": "leap DOB before anniversary ok",
+      "pass": true,
+      "detail": "years=undefined"
+    },
+    {
+      "tool": "age-calculator",
+      "caseName": "future DOB rejected",
+      "pass": true,
+      "detail": "Date of birth cannot be in the future."
+    },
+    {
+      "tool": "date-difference-calculator",
+      "caseName": "28 Feb→1 Mar 2024 = 2 days",
+      "pass": true,
+      "detail": "got 2"
+    },
+    {
+      "tool": "time-calculator",
+      "caseName": "1:30+2:45 duration add",
+      "pass": true,
+      "detail": "primary=4h 15m 0s"
+    },
+    {
+      "tool": "time-calculator",
+      "caseName": "midnight cross 23:00→01:00 = 2h",
+      "pass": true,
+      "detail": "sec=7200"
+    },
+    {
+      "tool": "speed-calculator",
+      "caseName": "100km/2h = 50",
+      "pass": true,
+      "detail": "got 50"
+    },
+    {
+      "tool": "speed-calculator",
+      "caseName": "zero time rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "currency-converter",
+      "caseName": "100 USD→INR = 9255 fallback",
+      "pass": true,
+      "detail": "got 9255"
+    },
+    {
+      "tool": "currency-converter",
+      "caseName": "indicative fallback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "currency-converter",
+      "caseName": "INR→USD inverse of fallback",
+      "pass": true,
+      "detail": "got 100"
+    },
+    {
+      "tool": "currency-converter",
+      "caseName": "100 USD→EUR fallback",
+      "pass": true,
+      "detail": "got 92.15"
+    },
+    {
+      "tool": "currency-converter",
+      "caseName": "JPY→INR via USD cross",
+      "pass": true,
+      "detail": "got 576.24"
+    },
+    {
+      "tool": "currency-converter",
+      "caseName": "negative amount rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "length-converter",
+      "caseName": "1 m = 3.28084 ft",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "weight-converter",
+      "caseName": "1 kg = 2.204623 lb",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "area-converter",
+      "caseName": "1 m² = 10.76391 ft²",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "volume-converter",
+      "caseName": "US gal ≠ Imp gal",
+      "pass": true,
+      "detail": "us=0.264172052 imp=0.219969248"
+    },
+    {
+      "tool": "data-storage-converter",
+      "caseName": "1 GB bytes ≠ 1 GiB bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "data-storage-converter",
+      "caseName": "negative rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "time-zone-converter",
+      "caseName": "NY winter UTC−5",
+      "pass": true,
+      "detail": "-300"
+    },
+    {
+      "tool": "time-zone-converter",
+      "caseName": "NY summer UTC−4",
+      "pass": true,
+      "detail": "-240"
+    },
+    {
+      "tool": "time-zone-converter",
+      "caseName": "DST gap 02:30 moves forward to 03:30",
+      "pass": true,
+      "detail": "2026-03-08T03:30:00"
+    },
+    {
+      "tool": "time-zone-converter",
+      "caseName": "DST gap is reported",
+      "pass": true,
+      "detail": "2026-03-08 02:30 does not exist in America/New_York because clocks jump forward for daylight saving; it was read as 2026-03-08 03:30. America/New_York is observing daylight saving at this instant. Source and destination differ in DST status — offsets are taken from IANA rules for this date, not fixed year-round values."
+    },
+    {
+      "tool": "time-zone-converter",
+      "caseName": "normal time has no gap note",
+      "pass": true,
+      "detail": "America/New_York is on standard time at this instant"
+    },
+    {
+      "tool": "time-zone-converter",
+      "caseName": "India fixed +5:30",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "unix-timestamp-converter",
+      "caseName": "epoch 0",
+      "pass": true,
+      "detail": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "tool": "unix-timestamp-converter",
+      "caseName": "invalid rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "unix-timestamp-converter",
+      "caseName": "ms-looking warns under seconds unit",
+      "pass": true,
+      "detail": "Timestamp is outside the supported range (approx. 1870–2100). This value looks like milliseconds (≥13 digits). Confirm you did not mean milliseconds."
+    },
+    {
+      "tool": "number-base-converter",
+      "caseName": "255→FF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "number-base-converter",
+      "caseName": "fraction rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "number-base-converter",
+      "caseName": "negative −1010",
+      "pass": true,
+      "detail": "-1010"
+    },
+    {
+      "tool": "temperature-converter",
+      "caseName": "0°C→32°F",
+      "pass": true,
+      "detail": "32"
+    },
+    {
+      "tool": "temperature-converter",
+      "caseName": "below absolute zero rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "savings-goal-calculator",
+      "caseName": "12 months estimate",
+      "pass": true,
+      "detail": "got 12"
+    },
+    {
+      "tool": "savings-goal-calculator",
+      "caseName": "20 months remaining path",
+      "pass": true,
+      "detail": "got 20"
+    },
+    {
+      "tool": "savings-goal-calculator",
+      "caseName": "remaining 200000",
+      "pass": true,
+      "detail": "got 200000"
+    },
+    {
+      "tool": "savings-goal-calculator",
+      "caseName": "progress ~16.67%",
+      "pass": true,
+      "detail": "got 16.67"
+    },
+    {
+      "tool": "savings-goal-calculator",
+      "caseName": "already reached",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "tool": "salary-calculator",
+      "caseName": "take-home computed",
+      "pass": true,
+      "detail": "takeHome=90200"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "new regime FY tax returns",
+      "pass": true,
+      "detail": "finalTax=0 year=2025-26"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "surcharge relief above ₹1 Cr uses 10% band at threshold",
+      "pass": true,
+      "detail": "surcharge=265000"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "new regime tax does not drop above ₹5000000",
+      "pass": true,
+      "detail": "below=1123200 above=1133600"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "new regime tax does not drop above ₹10000000",
+      "pass": true,
+      "detail": "below=2951520 above=2961920"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "new regime tax does not drop above ₹20000000",
+      "pass": true,
+      "detail": "below=6673680 above=6684080"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "new regime tax does not drop above ₹50000000",
+      "pass": true,
+      "detail": "below=18954000 above=18957900"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "old regime tax does not drop above ₹5000000",
+      "pass": true,
+      "detail": "below=1365000 above=1375400"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "old regime tax does not drop above ₹10000000",
+      "pass": true,
+      "detail": "below=3217500 above=3227900"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "old regime tax does not drop above ₹20000000",
+      "pass": true,
+      "detail": "below=6951750 above=6962150"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "old regime tax does not drop above ₹50000000",
+      "pass": true,
+      "detail": "below=19256250 above=19266650"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "₹1 Cr baseline",
+      "pass": true,
+      "detail": "finalTax=2951520"
+    },
+    {
+      "tool": "electricity-bill-calculator",
+      "caseName": "200×6+50=1250",
+      "pass": true,
+      "detail": "got 1250"
+    },
+    {
+      "tool": "emi-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/emi-calculator"
+    },
+    {
+      "tool": "gst-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/gst-calculator"
+    },
+    {
+      "tool": "salary-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/salary-calculator"
+    },
+    {
+      "tool": "income-tax-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/income-tax-calculator"
+    },
+    {
+      "tool": "interest-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/interest-calculator"
+    },
+    {
+      "tool": "compound-interest-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/compound-interest-calculator"
+    },
+    {
+      "tool": "loan-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/loan-calculator"
+    },
+    {
+      "tool": "age-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/age-calculator"
+    },
+    {
+      "tool": "percentage-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/percentage-calculator"
+    },
+    {
+      "tool": "discount-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/discount-calculator"
+    },
+    {
+      "tool": "bmi-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/bmi-calculator"
+    },
+    {
+      "tool": "date-difference-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/date-difference-calculator"
+    },
+    {
+      "tool": "time-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/time-calculator"
+    },
+    {
+      "tool": "electricity-bill-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/electricity-bill-calculator"
+    },
+    {
+      "tool": "speed-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/speed-calculator"
+    },
+    {
+      "tool": "currency-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/currency-converter"
+    },
+    {
+      "tool": "length-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/length-converter"
+    },
+    {
+      "tool": "weight-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/weight-converter"
+    },
+    {
+      "tool": "temperature-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/temperature-converter"
+    },
+    {
+      "tool": "area-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/area-converter"
+    },
+    {
+      "tool": "volume-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/volume-converter"
+    },
+    {
+      "tool": "data-storage-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/data-storage-converter"
+    },
+    {
+      "tool": "time-zone-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/time-zone-converter"
+    },
+    {
+      "tool": "unix-timestamp-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/unix-timestamp-converter"
+    },
+    {
+      "tool": "number-base-converter",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/converters/number-base-converter"
+    },
+    {
+      "tool": "savings-goal-calculator",
+      "caseName": "dedicated route mapped",
+      "pass": true,
+      "detail": "/calculators/savings-goal-calculator"
+    },
+    {
+      "tool": "catalog",
+      "caseName": "all tools dedicated (no generic leftovers)",
+      "pass": true,
+      "detail": "26 tools"
+    }
+  ],
+  "failed": [],
+  "byTool": {
+    "catalog": {
+      "pass": 2,
+      "fail": 0
+    },
+    "emi-calculator": {
+      "pass": 4,
+      "fail": 0
+    },
+    "gst-calculator": {
+      "pass": 6,
+      "fail": 0
+    },
+    "percentage-calculator": {
+      "pass": 3,
+      "fail": 0
+    },
+    "discount-calculator": {
+      "pass": 2,
+      "fail": 0
+    },
+    "interest-calculator": {
+      "pass": 2,
+      "fail": 0
+    },
+    "compound-interest-calculator": {
+      "pass": 2,
+      "fail": 0
+    },
+    "loan-calculator": {
+      "pass": 2,
+      "fail": 0
+    },
+    "bmi-calculator": {
+      "pass": 2,
+      "fail": 0
+    },
+    "age-calculator": {
+      "pass": 3,
+      "fail": 0
+    },
+    "date-difference-calculator": {
+      "pass": 2,
+      "fail": 0
+    },
+    "time-calculator": {
+      "pass": 3,
+      "fail": 0
+    },
+    "speed-calculator": {
+      "pass": 3,
+      "fail": 0
+    },
+    "currency-converter": {
+      "pass": 7,
+      "fail": 0
+    },
+    "length-converter": {
+      "pass": 2,
+      "fail": 0
+    },
+    "weight-converter": {
+      "pass": 2,
+      "fail": 0
+    },
+    "area-converter": {
+      "pass": 2,
+      "fail": 0
+    },
+    "volume-converter": {
+      "pass": 2,
+      "fail": 0
+    },
+    "data-storage-converter": {
+      "pass": 3,
+      "fail": 0
+    },
+    "time-zone-converter": {
+      "pass": 7,
+      "fail": 0
+    },
+    "unix-timestamp-converter": {
+      "pass": 4,
+      "fail": 0
+    },
+    "number-base-converter": {
+      "pass": 4,
+      "fail": 0
+    },
+    "temperature-converter": {
+      "pass": 3,
+      "fail": 0
+    },
+    "savings-goal-calculator": {
+      "pass": 6,
+      "fail": 0
+    },
+    "salary-calculator": {
+      "pass": 2,
+      "fail": 0
+    },
+    "income-tax-calculator": {
+      "pass": 12,
+      "fail": 0
+    },
+    "electricity-bill-calculator": {
+      "pass": 2,
+      "fail": 0
+    }
+  },
+  "at": "2026-12-08T17:34:27.476Z"
+}
