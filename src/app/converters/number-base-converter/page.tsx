@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
 import { NumberBaseConverter } from "@/components/number-base-converter";
 import { ConverterToolPage } from "@/components/converter-page";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const canonicalPath = "/converters/number-base-converter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Number Base Converter",
   description: "Convert integers between binary, octal, decimal, hexadecimal and custom bases 2–36 with BigInt exact math and step-by-step explanations. Free and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Number Base Converter | NUMIX",
-    description: "Exact BigInt base conversion with negative integers, validation and worked steps.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 export default function NumberBaseConverterPage() {
   return (

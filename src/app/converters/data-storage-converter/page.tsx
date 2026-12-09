@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
 import { DataStorageConverter } from "@/components/data-storage-converter";
 import { ConverterToolPage } from "@/components/converter-page";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const canonicalPath = "/converters/data-storage-converter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Data Storage Converter",
   description: "Convert bits, bytes, KB/MB/GB/TB/PB and KiB/MiB/GiB/TiB. Decimal SI and binary IEC modes keep GB distinct from GiB. Free and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Data Storage Converter | NUMIX",
-    description: "Compare SI (×1000) and IEC (×1024) storage units with a full comparison table.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 export default function DataStorageConverterPage() {
   return (

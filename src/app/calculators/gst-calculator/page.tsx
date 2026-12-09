@@ -1,25 +1,21 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { GstCalculator } from "@/components/gst-calculator";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("gst-calculator")!;
 const canonicalPath = "/calculators/gst-calculator";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "GST Calculator India",
   description: "Add or remove GST with an itemized CGST, SGST or IGST breakdown. Includes selectable example rates, accurate reverse GST, and Indian rupee formatting.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "GST Calculator India | NUMIX",
-    description: "Calculate GST-inclusive or pre-tax amounts with an itemized CGST, SGST or IGST breakdown in Indian rupees.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -76,6 +72,7 @@ export default function GstCalculatorPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">GST Calculator</span>
       </nav>
@@ -119,6 +116,7 @@ export default function GstCalculatorPage() {
           <div className="aside-links"><h2>Related tools</h2>
             {relatedTools.map((related) => <Link href={getToolHref(related.slug)} key={related.slug}><span>{related.name}</span><ArrowRight size={15} /></Link>)}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

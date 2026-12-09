@@ -1,25 +1,21 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { SavingsGoalCalculator } from "@/components/savings-goal-calculator";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("savings-goal-calculator")!;
 const canonicalPath = "/calculators/savings-goal-calculator";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Savings Goal Calculator",
   description: "Estimate how long regular monthly contributions may take to reach a savings target, with optional interest. Free, instant and private — nothing is stored.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Savings Goal Calculator | NUMIX",
-    description: "Plan a savings target with current balance, monthly contributions, optional interest, progress and time-to-goal.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -72,6 +68,7 @@ export default function SavingsGoalCalculatorPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">Savings Goal Calculator</span>
       </nav>
@@ -127,6 +124,7 @@ export default function SavingsGoalCalculatorPage() {
               </Link>
             ))}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
 import { VolumeConverter } from "@/components/volume-converter";
 import { ConverterToolPage } from "@/components/converter-page";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const canonicalPath = "/converters/volume-converter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Volume Converter",
   description: "Convert millilitres, litres, cubic metres, cubic inches, cubic feet, US gallons/quarts/cups and imperial gallons. US and Imperial units are clearly labelled. Free and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Volume Converter | NUMIX",
-    description: "Swap metric, US and Imperial volume units with an all-unit comparison table.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 export default function VolumeConverterPage() {
   return (

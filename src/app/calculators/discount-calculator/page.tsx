@@ -1,25 +1,21 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { DiscountCalculator } from "@/components/discount-calculator";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("discount-calculator")!;
 const canonicalPath = "/calculators/discount-calculator";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Discount Calculator",
   description: "Calculate successive percentage or fixed discounts, total savings, effective discount percentage and optional GST on the sale price in Indian rupees.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Discount Calculator | NUMIX",
-    description: "Find discounted prices, successive offers, savings and optional GST with Indian rupee formatting.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -76,6 +72,7 @@ export default function DiscountCalculatorPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">Discount Calculator</span>
       </nav>
@@ -135,6 +132,7 @@ export default function DiscountCalculatorPage() {
               </Link>
             ))}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

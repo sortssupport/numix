@@ -1,26 +1,22 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { InterestCalculator } from "@/components/interest-calculator";
 import { DAY_COUNT_CONVENTION } from "@/lib/interest-calculator";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("interest-calculator")!;
 const canonicalPath = "/calculators/interest-calculator";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Simple Interest Calculator",
   description: "Calculate simple interest in rupees for investments or borrowing. Supports days, months or years with an Actual/365 day-count convention. No compounding.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Simple Interest Calculator | NUMIX",
-    description: "Work out simple interest, total amount and effective period with clear calculation steps.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -77,6 +73,7 @@ export default function InterestCalculatorPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">Simple Interest Calculator</span>
       </nav>
@@ -134,6 +131,7 @@ export default function InterestCalculatorPage() {
               </Link>
             ))}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

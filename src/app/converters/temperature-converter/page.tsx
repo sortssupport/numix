@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
 import { TemperatureConverter } from "@/components/temperature-converter";
 import { ConverterToolPage } from "@/components/converter-page";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const canonicalPath = "/converters/temperature-converter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Temperature Converter",
   description: "Convert Celsius, Fahrenheit and Kelvin instantly with absolute-zero validation, formula steps and all-scale comparison. Free and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Temperature Converter | NUMIX",
-    description: "Swap °C, °F and K with clear formulas. Values below absolute zero are rejected.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 export default function TemperatureConverterPage() {
   return (

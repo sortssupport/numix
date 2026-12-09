@@ -1,27 +1,23 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { IncomeTaxCalculator } from "@/components/income-tax-calculator";
 import { incomeTaxYears } from "@/lib/income-tax-rules";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("income-tax-calculator")!;
 const canonicalPath = "/calculators/income-tax-calculator";
 const supportedYears = incomeTaxYears.map((year) => year.label).join(", ");
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Income Tax Calculator India",
   description: `Estimate Indian income tax for verified financial years (${supportedYears}) under the new or old regime, including rebate, surcharge and cess. Local-only estimate.`,
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Income Tax Calculator India | NUMIX",
-    description: "Calculate taxable income and estimated tax from officially verified slabs for supported financial years.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -78,6 +74,7 @@ export default function IncomeTaxCalculatorPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">Income Tax Calculator</span>
       </nav>
@@ -136,6 +133,7 @@ export default function IncomeTaxCalculatorPage() {
               </Link>
             ))}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

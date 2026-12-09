@@ -1,25 +1,21 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { PercentageCalculator } from "@/components/percentage-calculator";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("percentage-calculator")!;
 const canonicalPath = "/calculators/percentage-calculator";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Percentage Calculator",
   description: "Calculate percentages in eight modes: find X% of Y, reverse percentages, increase, decrease, difference, and add or subtract a percentage. Instant formulas and steps.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Percentage Calculator | NUMIX",
-    description: "A multi-purpose percentage calculator with formulas, step-by-step math and instant answers.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -76,6 +72,7 @@ export default function PercentageCalculatorPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">Percentage Calculator</span>
       </nav>
@@ -136,6 +133,7 @@ export default function PercentageCalculatorPage() {
               </Link>
             ))}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

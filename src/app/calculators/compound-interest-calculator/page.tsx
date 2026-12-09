@@ -1,25 +1,21 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { CompoundInterestCalculator } from "@/components/compound-interest-calculator";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("compound-interest-calculator")!;
 const canonicalPath = "/calculators/compound-interest-calculator";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Compound Interest Calculator",
   description: "Project investment growth with yearly to daily compounding, optional recurring contributions, beginning or end-of-period timing, a year-wise table and principal versus interest chart.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Compound Interest Calculator | NUMIX",
-    description: "Calculate compound growth with recurring contributions, clear assumptions and Indian rupee formatting.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -76,6 +72,7 @@ export default function CompoundInterestCalculatorPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">Compound Interest Calculator</span>
       </nav>
@@ -133,6 +130,7 @@ export default function CompoundInterestCalculatorPage() {
               </Link>
             ))}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

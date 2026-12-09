@@ -1,26 +1,22 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { CurrencyConverter } from "@/components/currency-converter";
 import { FALLBACK_RATES_DATE, FALLBACK_RATES_LABEL, FRANKFURTER_PROVIDER_LABEL } from "@/lib/currency-rates";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("currency-converter")!;
 const canonicalPath = "/converters/currency-converter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Currency Converter",
   description: "Convert amounts between INR, USD, EUR, GBP, AED, JPY and every Frankfurter currency using browser-fetched reference rates with a dated offline fallback. Free and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Currency Converter | NUMIX",
-    description: "Swap currencies with Frankfurter live reference rates, flags, search and clearly labelled indicative fallbacks.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -77,6 +73,7 @@ export default function CurrencyConverterPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">Currency Converter</span>
       </nav>
@@ -133,6 +130,7 @@ export default function CurrencyConverterPage() {
               </Link>
             ))}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
 import { TimeZoneConverter } from "@/components/time-zone-converter";
 import { ConverterToolPage } from "@/components/converter-page";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const canonicalPath = "/converters/time-zone-converter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Time Zone Converter",
   description: "Convert date and time between IANA time zones for India, USA, UK, UAE, Japan, Australia and more. DST-aware via browser Intl. Free and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Time Zone Converter | NUMIX",
-    description: "Swap time zones with UTC offsets and daylight saving status for the selected instant.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 export default function TimeZoneConverterPage() {
   return (

@@ -1,25 +1,21 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/breadcrumb-json-ld";
+import { AdSlot } from "@/components/ads/AdSlot";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ChevronRight, ShieldCheck } from "lucide-react";
 import { EmiCalculator } from "@/components/emi-calculator";
 import { getTool, getToolHref } from "@/lib/tools";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 
 const tool = getTool("emi-calculator")!;
 const canonicalPath = "/calculators/emi-calculator";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "EMI Calculator",
   description: "Calculate your monthly loan EMI, total interest, repayment amount and monthly amortization schedule in rupees. Free, instant and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "EMI Calculator | NUMIX",
-    description: "Estimate your loan EMI, interest and repayment schedule with instant Indian rupee calculations.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 const faqs = [
   {
@@ -76,6 +72,7 @@ export default function EmiCalculatorPage() {
     <main className="tool-page page-width">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(structuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJson(faqStructuredData) }} />
+      <BreadcrumbJsonLd name={tool.name} path={canonicalPath} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link><ChevronRight size={14} /><Link href="/#tools">Tools</Link><ChevronRight size={14} /><span aria-current="page">EMI Calculator</span>
       </nav>
@@ -113,6 +110,7 @@ export default function EmiCalculatorPage() {
           <div className="aside-links"><h2>Related tools</h2>
             {relatedTools.map((related) => <Link href={getToolHref(related.slug)} key={related.slug}><span>{related.name}</span><ArrowRight size={15} /></Link>)}
           </div>
+          <AdSlot slot="sidebar" />
         </aside>
       </div>
     </main>

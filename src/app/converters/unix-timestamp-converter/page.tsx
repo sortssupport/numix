@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
 import { UnixTimestampConverter } from "@/components/unix-timestamp-converter";
 import { ConverterToolPage } from "@/components/converter-page";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const canonicalPath = "/converters/unix-timestamp-converter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Unix Timestamp Converter",
   description: "Convert Unix timestamps to readable UTC/local dates and back. Supports seconds and milliseconds without silent unit confusion. Free and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Unix Timestamp Converter | NUMIX",
-    description: "Show ISO 8601, Unix seconds, Unix milliseconds and the live current timestamp.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 export default function UnixTimestampConverterPage() {
   return (

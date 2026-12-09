@@ -35,6 +35,7 @@ import type { LucideIcon } from "lucide-react";
 import { subscribeToSections, takePendingSection } from "@/lib/section-nav";
 import { categories, countForFilter, getTool, getToolHref, matchesFilter, tools, type ToolFilter } from "@/lib/tools";
 import { getRecentSlugs, subscribeToRecentTools } from "@/lib/recent-tools";
+import { AdSlot } from "@/components/ads/AdSlot";
 
 const iconMap: Record<string, LucideIcon> = {
   calculator: CalculatorIcon,
@@ -194,6 +195,8 @@ export function Dashboard() {
         </div>
       </section>
 
+      <div className="page-width"><AdSlot slot="top" /></div>
+
       <section className="popular-section page-width" aria-labelledby="popular-heading">
         <div className="section-heading compact-heading">
           <div><h2 id="popular-heading">Popular tools</h2></div>
@@ -286,12 +289,23 @@ export function Dashboard() {
       <section className="privacy-banner page-width" id="about">
         <span className="privacy-icon"><Check size={20} /></span>
         <div><strong>Private by design</strong><p>Your calculations are processed locally in your browser. We do not store your entered values or calculation history.</p></div>
-        <span className="privacy-lock">No accounts&nbsp; · &nbsp;No tracking&nbsp; · &nbsp;No data stored</span>
+        <span className="privacy-lock">No accounts&nbsp; · &nbsp;No input storage&nbsp; · &nbsp;Local calculations</span>
       </section>
 
       <section className="bottom-cta page-width" id="contact">
-        <div><h2>Make the numbers make sense.</h2><p>Free to use, with your privacy built in. Questions about data handling? See our <a href="#about">privacy commitment</a>.</p></div>
+        <div><h2>Make the numbers make sense.</h2><p>Free to use, with your privacy built in. Questions about data handling? See our <Link href="/privacy">privacy policy</Link> or <Link href="/contact">contact us</Link>.</p></div>
         <a className="hero-cta" href="#tools">Browse all tools <ArrowRight size={16} /></a>
+      </section>
+      <section className="ecosystem-showcase page-width" aria-labelledby="ecosystem-heading">
+        <h2 id="ecosystem-heading">More Free Tools from SortsToolStack</h2>
+        <p>Explore more useful tools across our product family.</p>
+        <div>
+          <a href="https://sortstoolstack.in" target="_blank" rel="noopener">SortsToolStack Hub</a>
+          <a href="https://devtools.sortstoolstack.in" target="_blank" rel="noopener">DevTools</a>
+          <a href="https://imvora.sortstoolstack.in" target="_blank" rel="noopener">IMVORA</a>
+          <a href="https://pulsegrid.sortstoolstack.in" target="_blank" rel="noopener">PulseGrid</a>
+          <a href="https://pageox.sortstoolstack.in" target="_blank" rel="noopener">PageOx</a>
+        </div>
       </section>
     </main>
   );

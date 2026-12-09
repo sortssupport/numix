@@ -2,11 +2,15 @@
   "name": "numix",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=22.18.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "tsc --noEmit",
     "test": "npx tsx scripts/audit-smoke.mjs && npx tsx scripts/currency-api-test.mjs && node scripts/privacy-audit.mjs",
     "test:smoke": "npx tsx scripts/audit-smoke.mjs",
     "test:currency": "npx tsx scripts/currency-api-test.mjs",

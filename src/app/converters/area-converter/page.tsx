@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
+import { createRouteMetadata } from "@/lib/seo";
 import { AreaConverter } from "@/components/area-converter";
 import { ConverterToolPage } from "@/components/converter-page";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const canonicalPath = "/converters/area-converter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createRouteMetadata({
   title: "Area Converter",
   description: "Convert mm², cm², m², km², hectares, acres, in², ft², yd² and mi² with exact constants, formula steps and a reference table. Free and private.",
-  alternates: { canonical: canonicalPath },
-  openGraph: {
-    title: "Area Converter | NUMIX",
-    description: "Swap metric and imperial area units with an all-unit reference table.",
-    url: `${SITE_URL}${canonicalPath}`,
-    siteName: SITE_NAME,
-    type: "website",
-  },
-};
+  path: canonicalPath,
+});
 
 export default function AreaConverterPage() {
   return (
