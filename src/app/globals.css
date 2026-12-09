@@ -1573,7 +1573,7 @@ kbd { border-color: var(--n-200); border-radius: 6px; background: #fff; color: v
   .bottom-cta { align-items: flex-start; flex-direction: column; margin-top: 54px; margin-bottom: 55px; }
   .bottom-cta h2 { font-size: 22px; }
   .footer-inner > p { flex-basis: 100%; }
-  .footer-links { margin-right: auto; }
+  .footer-links { flex-wrap: wrap; margin-right: auto; }
   .copyright { margin-left: 0; }
   .tool-page { padding-top: 20px; }
   .breadcrumbs { gap: 4px; font-size: 10.5px; }
