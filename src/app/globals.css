@@ -1765,4 +1765,11 @@ kbd { border-color: var(--n-200); border-radius: 6px; background: #fff; color: v
   .content-page-body section, .content-page-body > p { padding: 18px; }
   .ecosystem-showcase { margin-top: 42px; padding: 18px; }
   .ecosystem-links { width: calc(100% - 32px); }
+  .tool-main-column { grid-template-columns: minmax(0, 1fr); }
+  .ci-breakdown, .loan-breakdown, .emi-breakdown { align-items: flex-start; flex-direction: column; }
+  .ci-breakdown-legend, .loan-breakdown-legend, .emi-breakdown-legend { width: 100%; min-width: 0; }
+}
+
+@media (max-width: 320px) {
+  .popular-grid { grid-template-columns: minmax(0, 1fr); }
 }
