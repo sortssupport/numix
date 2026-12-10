@@ -12,6 +12,7 @@ export const metadata: Metadata = createRouteMetadata({
 export default function PrivacyPage() {
   return (
     <ContentPage
+      path="/privacy"
       title="Privacy Policy"
       intro="This policy describes the information handled when you use NUMIX."
     >

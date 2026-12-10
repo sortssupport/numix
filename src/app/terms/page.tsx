@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ContentPage } from "@/components/content-page";
 import { createRouteMetadata } from "@/lib/seo";
 
@@ -11,6 +12,7 @@ export const metadata: Metadata = createRouteMetadata({
 export default function TermsPage() {
   return (
     <ContentPage
+      path="/terms"
       title="Terms of Use"
       intro="By using NUMIX, you agree to use the site responsibly and understand the limits described here."
     >
@@ -28,7 +30,7 @@ export default function TermsPage() {
       </section>
       <section>
         <h2>Contact</h2>
-        <p>Questions about these terms can be sent through our <a href="/contact">Contact page</a>.</p>
+        <p>Questions about these terms can be sent through our <Link href="/contact">Contact Us page</Link>.</p>
       </section>
     </ContentPage>
   );

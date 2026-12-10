@@ -1738,7 +1738,7 @@ kbd { border-color: var(--n-200); border-radius: 6px; background: #fff; color: v
 .content-page .tool-page-intro { margin-bottom: 30px; }
 .content-page-body { display: grid; gap: 18px; }
 .content-page-body section, .content-page-body > p { margin: 0; padding: 22px 24px; border: 1px solid var(--n-100); border-radius: 16px; background: #fff; box-shadow: var(--shadow-sm); }
-.content-page-body h2 { margin: 0 0 10px; font-size: 19px; }
+.content-page-body h2 { margin: 0 0 10px; color: var(--ink); font-size: 19px; font-weight: 750; letter-spacing: -.01em; }
 .content-page-body p { margin: 0 0 10px; color: var(--n-600); }
 .content-page-body p:last-child { margin-bottom: 0; }
 .content-page-body a { color: var(--b-600); text-decoration: underline; text-underline-offset: 3px; }
@@ -1748,12 +1748,10 @@ kbd { border-color: var(--n-200); border-radius: 6px; background: #fff; color: v
 .not-found-page p { max-width: 580px; margin: 0 0 22px; color: var(--n-600); }
 .not-found-links { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
 .not-found-links > a:last-child { color: var(--b-600); text-decoration: underline; text-underline-offset: 3px; }
-.ecosystem-showcase { margin-top: 60px; margin-bottom: 70px; padding: 24px; border: 1px solid var(--n-100); border-radius: 18px; background: var(--n-25); }
-.ecosystem-showcase h2, .ecosystem-links h2 { margin: 0; font-size: 18px; }
-.ecosystem-showcase p { margin: 5px 0 14px; color: var(--n-500); font-size: 13px; }
-.ecosystem-showcase > div, .ecosystem-links > div { display: flex; flex-wrap: wrap; gap: 10px 18px; }
-.ecosystem-showcase a, .ecosystem-links a { color: var(--b-600); font-size: 13px; font-weight: 650; }
-.ecosystem-showcase a:hover, .ecosystem-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ecosystem-links h2 { margin: 0; font-size: 18px; }
+.ecosystem-links > div { display: flex; flex-wrap: wrap; gap: 10px 18px; }
+.ecosystem-links a { color: var(--b-600); font-size: 13px; font-weight: 650; }
+.ecosystem-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .ecosystem-links { display: grid; gap: 11px; padding-top: 18px; padding-bottom: 18px; }
 .ecosystem-links h2 { font-size: 14px; }
 .ad-slot { width: 100%; display: grid; place-items: center; margin: 24px auto; padding: 8px; overflow: hidden; }
@@ -1763,7 +1761,6 @@ kbd { border-color: var(--n-200); border-radius: 6px; background: #fff; color: v
 @media (max-width: 520px) {
   .content-page { padding-top: 32px; }
   .content-page-body section, .content-page-body > p { padding: 18px; }
-  .ecosystem-showcase { margin-top: 42px; padding: 18px; }
   .ecosystem-links { width: calc(100% - 32px); }
   .tool-main-column { grid-template-columns: minmax(0, 1fr); }
   .ci-breakdown, .loan-breakdown, .emi-breakdown { align-items: flex-start; flex-direction: column; }
@@ -1772,4 +1769,32 @@ kbd { border-color: var(--n-200); border-radius: 6px; background: #fff; color: v
 
 @media (max-width: 320px) {
   .popular-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* About Us, Contact Us and Site Map pages */
+.content-page-body ul { margin: 0 0 10px; padding-left: 20px; color: var(--n-600); }
+.content-page-body li { margin: 6px 0; line-height: 1.6; }
+.content-page-body li strong { color: var(--ink); }
+.content-page-body ul.about-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 4px 0 0; padding: 0; list-style: none; }
+.about-groups li { display: grid; gap: 4px; margin: 0; padding: 14px 16px; border: 1px solid var(--n-100); border-radius: 12px; background: var(--n-25); font-size: 13.5px; }
+.content-page-body .about-groups a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.content-page-body .about-groups a:hover { color: var(--b-600); }
+.about-groups strong { color: var(--b-600); font-size: 20px; }
+.content-page-body ul.site-map-list { columns: 2; column-gap: 32px; margin: 0; padding: 0; list-style: none; }
+.site-map-list li { margin: 0 0 8px; break-inside: avoid; }
+.contact-form { display: grid; gap: 14px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--n-100); }
+.contact-form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.contact-form label { display: grid; gap: 6px; }
+.contact-form label > span { color: var(--ink); font-size: 13.5px; font-weight: 650; }
+.contact-form label em { color: var(--n-400); font-size: 12px; font-style: normal; font-weight: 500; }
+.contact-form select, .contact-form textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--n-200); border-radius: 10px; color: var(--ink); background: #fff; font: inherit; font-size: 14px; }
+.contact-form textarea { resize: vertical; min-height: 130px; line-height: 1.5; }
+.contact-form select:focus, .contact-form textarea:focus { border-color: var(--b-500); outline: 3px solid rgb(26 92 245 / 18%); outline-offset: 0; }
+.contact-form-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.contact-form-actions button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 10px; font: inherit; font-size: 14px; cursor: pointer; }
+.content-page-body .contact-form-note { margin: 0; color: var(--n-500); font-size: 12.5px; }
+
+@media (max-width: 720px) {
+  .content-page-body ul.about-groups, .contact-form-row { grid-template-columns: minmax(0, 1fr); }
+  .content-page-body ul.site-map-list { columns: 1; }
 }
