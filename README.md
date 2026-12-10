@@ -26,4 +26,6 @@ Open [http://localhost:3000](http://localhost:3000). Run `npm run typecheck`, `n
 
 The project targets Node.js 22.23.4 (see `.node-version`) and exports static files to `out/` for Cloudflare Pages. Use `npm ci` and `npm run build`; set the Pages build output directory to `out`. Configure `NEXT_PUBLIC_SITE_URL=https://numix.sortstoolstack.in` for canonical metadata, structured data, `sitemap.xml`, and `robots.txt`. `.env.example` documents optional AdSense client and slot IDs; without a client ID, the AdSense script and ad slots render nothing. `public/_headers` and `public/_redirects` provide static-host headers and legacy tool redirects. The site name and URL are defined once in `src/lib/site.ts`.
 
+SEO: page titles, descriptions, canonical links, social cards and structured data are built in `src/lib/seo.ts`. The social share image is `public/og-image.png` (1200x630). `sitemap.xml`, the footer and the `/site-map` page all read the page list from `src/lib/site-pages.ts`; when you change a page's content, update `CONTENT_UPDATED` there so the sitemap's `lastmod` dates stay accurate.
+
 Brand assets: `public/logo.png` (icon) and `public/wordmark.png` (NUMIX wordmark); the favicon and app icons live in `src/app/`.

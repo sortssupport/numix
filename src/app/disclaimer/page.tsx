@@ -11,6 +11,7 @@ export const metadata: Metadata = createRouteMetadata({
 export default function DisclaimerPage() {
   return (
     <ContentPage
+      path="/disclaimer"
       title="Calculator Disclaimer"
       intro="Check the assumptions and verify important results before making decisions."
     >

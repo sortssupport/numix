@@ -296,17 +296,6 @@ export function Dashboard() {
         <div><h2>Make the numbers make sense.</h2><p>Free to use, with your privacy built in. Questions about data handling? See our <Link href="/privacy">privacy policy</Link> or <Link href="/contact">contact us</Link>.</p></div>
         <a className="hero-cta" href="#tools">Browse all tools <ArrowRight size={16} /></a>
       </section>
-      <section className="ecosystem-showcase page-width" aria-labelledby="ecosystem-heading">
-        <h2 id="ecosystem-heading">More Free Tools from SortsToolStack</h2>
-        <p>Explore more useful tools across our product family.</p>
-        <div>
-          <a href="https://sortstoolstack.in" target="_blank" rel="noopener">SortsToolStack Hub</a>
-          <a href="https://devtools.sortstoolstack.in" target="_blank" rel="noopener">DevTools</a>
-          <a href="https://imvora.sortstoolstack.in" target="_blank" rel="noopener">IMVORA</a>
-          <a href="https://pulsegrid.sortstoolstack.in" target="_blank" rel="noopener">PulseGrid</a>
-          <a href="https://pageox.sortstoolstack.in" target="_blank" rel="noopener">PageOx</a>
-        </div>
-      </section>
     </main>
   );
 }

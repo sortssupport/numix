@@ -11,8 +11,8 @@ const links = [
   { label: "Home", href: "/" },
   { label: "Calculators", href: "/#calculators" },
   { label: "Converters", href: "/#converters" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
+  { label: "About Us", href: "/about" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 export function SiteHeader() {
