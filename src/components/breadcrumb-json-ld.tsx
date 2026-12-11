@@ -1,7 +1,15 @@
-import { createBreadcrumbData } from "@/lib/seo";
+import { createBreadcrumbData, type BreadcrumbParent } from "@/lib/seo";
 
-export function BreadcrumbJsonLd({ name, path }: { name: string; path: string }) {
-  const data = createBreadcrumbData(name, path);
+export function BreadcrumbJsonLd({
+  name,
+  path,
+  parent,
+}: {
+  name: string;
+  path: string;
+  parent?: BreadcrumbParent | null;
+}) {
+  const data = createBreadcrumbData(name, path, parent);
   return (
     <script
       type="application/ld+json"

@@ -35,6 +35,7 @@ import type { LucideIcon } from "lucide-react";
 import { subscribeToSections, takePendingSection } from "@/lib/section-nav";
 import { categories, countForFilter, getTool, getToolHref, matchesFilter, tools, type ToolFilter } from "@/lib/tools";
 import { getRecentSlugs, subscribeToRecentTools } from "@/lib/recent-tools";
+import { ecosystemLinks } from "@/lib/ecosystem";
 import { AdSlot } from "@/components/ads/AdSlot";
 
 const iconMap: Record<string, LucideIcon> = {
@@ -300,11 +301,9 @@ export function Dashboard() {
         <h2 id="ecosystem-heading">More Free Tools from SortsToolStack</h2>
         <p>Explore more useful tools across our product family.</p>
         <div>
-          <a href="https://sortstoolstack.in" target="_blank" rel="noopener">SortsToolStack Hub</a>
-          <a href="https://devtools.sortstoolstack.in" target="_blank" rel="noopener">DevTools</a>
-          <a href="https://imvora.sortstoolstack.in" target="_blank" rel="noopener">IMVORA</a>
-          <a href="https://pulsegrid.sortstoolstack.in" target="_blank" rel="noopener">PulseGrid</a>
-          <a href="https://pageox.sortstoolstack.in" target="_blank" rel="noopener">PageOx</a>
+          {ecosystemLinks.map((link) => (
+            <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>
+          ))}
         </div>
       </section>
     </main>

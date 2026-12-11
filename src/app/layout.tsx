@@ -8,6 +8,7 @@ import { SiteHeader } from "@/components/site-header";
 import { AdSenseScript } from "@/components/ads/AdSenseScript";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { COMPANY_NAME, COPYRIGHT_YEAR, SITE_NAME, SITE_URL, SUPPORT_EMAIL } from "@/lib/site";
+import { ecosystemLinks } from "@/lib/ecosystem";
 import "./globals.css";
 
 const brandSans = Plus_Jakarta_Sans({ subsets: ["latin"], display: "swap", variable: "--font-sans" });
@@ -55,11 +56,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <div className="ecosystem-links page-width">
             <h2>More Free Tools from SortsToolStack</h2>
             <div>
-              <a href="https://sortstoolstack.in" target="_blank" rel="noopener">SortsToolStack Hub</a>
-              <a href="https://devtools.sortstoolstack.in" target="_blank" rel="noopener">DevTools</a>
-              <a href="https://imvora.sortstoolstack.in" target="_blank" rel="noopener">IMVORA</a>
-              <a href="https://pulsegrid.sortstoolstack.in" target="_blank" rel="noopener">PulseGrid</a>
-              <a href="https://pageox.sortstoolstack.in" target="_blank" rel="noopener">PageOx</a>
+              {ecosystemLinks.map((link) => (
+                <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>
+              ))}
             </div>
           </div>
           <div className="footer-bottom">

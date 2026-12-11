@@ -68,14 +68,39 @@ export function createRouteMetadata({ title, description, path }: RouteMetadataI
   };
 }
 
-export function createBreadcrumbData(name: string, path: string) {
+export type BreadcrumbParent = {
+  name: string;
+  path: string;
+};
+
+export function createBreadcrumbData(
+  name: string,
+  path: string,
+  parent: BreadcrumbParent | null = { name: "Tools", path: "/#tools" },
+) {
+  const itemListElement = [
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+  ];
+
+  if (parent) {
+    itemListElement.push({
+      "@type": "ListItem",
+      position: itemListElement.length + 1,
+      name: parent.name,
+      item: `${SITE_URL}${parent.path}`,
+    });
+  }
+
+  itemListElement.push({
+    "@type": "ListItem",
+    position: itemListElement.length + 1,
+    name,
+    item: `${SITE_URL}${path}`,
+  });
+
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-      { "@type": "ListItem", position: 2, name: "Tools", item: `${SITE_URL}/#tools` },
-      { "@type": "ListItem", position: 3, name, item: `${SITE_URL}${path}` },
-    ],
+    itemListElement,
   };
 }
