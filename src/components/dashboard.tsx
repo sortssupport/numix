@@ -35,7 +35,6 @@ import type { LucideIcon } from "lucide-react";
 import { subscribeToSections, takePendingSection } from "@/lib/section-nav";
 import { categories, countForFilter, getTool, getToolHref, matchesFilter, tools, type ToolFilter } from "@/lib/tools";
 import { getRecentSlugs, subscribeToRecentTools } from "@/lib/recent-tools";
-import { ecosystemLinks } from "@/lib/ecosystem";
 import { AdSlot } from "@/components/ads/AdSlot";
 
 const iconMap: Record<string, LucideIcon> = {
@@ -296,15 +295,6 @@ export function Dashboard() {
       <section className="bottom-cta page-width" id="contact">
         <div><h2>Make the numbers make sense.</h2><p>Free to use, with your privacy built in. Questions about data handling? See our <Link href="/privacy">privacy policy</Link> or <Link href="/contact">contact us</Link>.</p></div>
         <a className="hero-cta" href="#tools">Browse all tools <ArrowRight size={16} /></a>
-      </section>
-      <section className="ecosystem-showcase page-width" aria-labelledby="ecosystem-heading">
-        <h2 id="ecosystem-heading">More Free Tools from SortsToolStack</h2>
-        <p>Explore more useful tools across our product family.</p>
-        <div>
-          {ecosystemLinks.map((link) => (
-            <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>
-          ))}
-        </div>
       </section>
     </main>
   );
