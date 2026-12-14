@@ -96,6 +96,23 @@ export default function CompoundInterestCalculatorPage() {
               <p>₹1,00,000 at 8% compounded monthly for 10 years grows to about ₹2,21,964 without contributions. Adding ₹5,000 at the end of each month raises the final value to about ₹11,36,694.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="ci-table-heading">
+            <h2 id="ci-table-heading">Compound Interest Growth Table (₹1,00,000 at 10% p.a.)</h2>
+            <p>Compare how compounding frequency affects a ₹1,00,000 lump-sum investment at 10% annual interest over 5 and 10 years:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Compounding Frequency</th><th>Effective Annual Rate</th><th>Value After 5 Years</th><th>Value After 10 Years</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Annual (1×/yr)</td><td>10.00%</td><td>₹1,61,051</td><td>₹2,59,374</td></tr>
+                  <tr><td>Half-Yearly (2×/yr)</td><td>10.25%</td><td>₹1,62,889</td><td>₹2,65,330</td></tr>
+                  <tr><td>Quarterly (4×/yr)</td><td>10.38%</td><td>₹1,63,862</td><td>₹2,68,506</td></tr>
+                  <tr><td>Monthly (12×/yr)</td><td>10.47%</td><td>₹1,64,531</td><td>₹2,70,704</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this compound interest calculator</h2>
             <ol className="howto-list">

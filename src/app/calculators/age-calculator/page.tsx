@@ -91,6 +91,25 @@ export default function AgeCalculatorPage() {
             <p>Age is found by counting complete calendar years, then complete calendar months and remaining days from the last calendar anniversary. Total days are the exact difference between the two dates; total weeks are completed seven-day periods. No 365-day approximation is used.</p>
             <div className="example-box"><span>EXAMPLE</span><p>A person born on 29 February 2000 is 21 years old on 28 February 2021 under the non-leap-year birthday convention used here.</p></div>
           </section>
+          <section className="content-card" aria-labelledby="age-table-heading">
+            <h2 id="age-table-heading">Age Milestones &amp; Exact Duration Reference</h2>
+            <p>Common age milestones expressed in approximate days, weeks, and months (accounting for leap years every 4 years):</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Age Milestone</th><th>Total Months</th><th>Approx. Weeks</th><th>Approx. Days</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1 Year</td><td>12 months</td><td>52 weeks</td><td>365–366 days</td></tr>
+                  <tr><td>5 Years</td><td>60 months</td><td>260 weeks</td><td>1,826 days</td></tr>
+                  <tr><td>18 Years (Legal Adult)</td><td>216 months</td><td>939 weeks</td><td>6,574 days</td></tr>
+                  <tr><td>25 Years</td><td>300 months</td><td>1,304 weeks</td><td>9,131 days</td></tr>
+                  <tr><td>60 Years (Senior Citizen)</td><td>720 months</td><td>3,130 weeks</td><td>21,915 days</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLE</span><p>Born on 15 August 1998 and checked on 14 December 2026: Exact age is 28 years, 3 months, and 29 days (over 10,348 days lived). If born on 29 February in a leap year, non-leap-year birthdays are celebrated on 28 February or 1 March depending on local convention.</p></div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this tool</h2>
             <ol className="howto-list">

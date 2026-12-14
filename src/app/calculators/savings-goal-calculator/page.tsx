@@ -90,6 +90,23 @@ export default function SavingsGoalCalculatorPage() {
               <p>Target ₹2,40,000 with ₹40,000 already saved and ₹10,000 monthly contributions at 0% interest reaches the goal in 20 months.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="savings-table-heading">
+            <h2 id="savings-table-heading">Savings Goal Timeline Reference (₹5,00,000 Target)</h2>
+            <p>Estimated months to reach a ₹5,00,000 goal starting from ₹50,000, comparing 0% (cash) vs 7% annual interest:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Monthly Saving</th><th>Months at 0%</th><th>Months at 7% p.a.</th><th>Total Contributed (at 7%)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>₹10,000 / mo</td><td>45 months</td><td>40 months</td><td>₹4,50,000</td></tr>
+                  <tr><td>₹15,000 / mo</td><td>30 months</td><td>28 months</td><td>₹4,70,000</td></tr>
+                  <tr><td>₹25,000 / mo</td><td>18 months</td><td>17 months</td><td>₹4,75,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLE</span><p>With ₹1,00,000 already saved toward a ₹6,00,000 emergency fund and ₹20,000/month contributions at 6% p.a., you reach the target in about 24 months.</p></div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this savings goal calculator</h2>
             <ol className="howto-list">

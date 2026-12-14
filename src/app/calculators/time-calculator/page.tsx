@@ -96,6 +96,25 @@ export default function TimeCalculatorPage() {
               <p>09:30:00 plus 2h 45m is 12:15:00. 22:00 to 06:00 with midnight crossing is 8h 0m 0s. 3661 seconds is 1h 1m 1s.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="time-table-heading">
+            <h2 id="time-table-heading">Time Unit &amp; 12-Hour / 24-Hour Conversion Table</h2>
+            <p>Reference equivalents for converting hours, minutes, seconds, and 12-hour vs 24-hour clock formats:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Duration / Clock</th><th>Minutes</th><th>Seconds</th><th>24-Hour Equivalent</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>15 minutes</td><td>15 min</td><td>900 sec</td><td>0.25 hours</td></tr>
+                  <tr><td>1 hour</td><td>60 min</td><td>3,600 sec</td><td>1.00 hours</td></tr>
+                  <tr><td>8 hours</td><td>480 min</td><td>28,800 sec</td><td>Standard workday</td></tr>
+                  <tr><td>2:30 PM</td><td>—</td><td>—</td><td>14:30</td></tr>
+                  <tr><td>11:45 PM</td><td>—</td><td>—</td><td>23:45</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>MIDNIGHT CROSSING EXAMPLE</span><p>A night shift starting at 22:15 (10:15 PM) and ending at 06:45 (6:45 AM) spans 8 hours and 30 minutes (510 minutes).</p></div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this time calculator</h2>
             <ol className="howto-list">

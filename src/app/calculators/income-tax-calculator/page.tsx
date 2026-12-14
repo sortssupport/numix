@@ -14,8 +14,8 @@ const canonicalPath = "/calculators/income-tax-calculator";
 const supportedYears = incomeTaxYears.map((year) => year.label).join(", ");
 
 export const metadata: Metadata = createRouteMetadata({
-  title: "Income Tax Calculator India",
-  description: `Estimate Indian income tax for verified financial years (${supportedYears}) under the new or old regime, including rebate, surcharge and cess. Local-only estimate.`,
+  title: "Income Tax Calculator India FY 2025-26 & 2026-27 | NUMIX",
+  description: "Free online IT calculator for India (FY 2025-26 & FY 2026-27). Compare New vs Old Tax Regime slabs, Section 87A rebate, standard deduction, and cess in ₹.",
   path: canonicalPath,
 });
 
@@ -81,7 +81,7 @@ export default function IncomeTaxCalculatorPage() {
       <Link href="/#tools" className="back-link"><ArrowLeft size={15} /> All tools</Link>
       <div className="tool-page-intro">
         <span className="tool-page-category">Financial</span>
-        <h1>Income Tax Calculator</h1>
+        <h1>Online Income Tax Calculator India</h1>
         <p>Estimate Indian income tax from verified slabs for supported financial years, with rebate, surcharge and cess spelled out.</p>
       </div>
 
@@ -98,6 +98,30 @@ export default function IncomeTaxCalculatorPage() {
               <span>EXAMPLE</span>
               <p>Under FY 2025-26 new-regime rules, salary of ₹12,75,000 with the ₹75,000 standard deduction leaves taxable income of ₹12,00,000. Section 87A rebate can reduce the slab tax to nil before cess on any remaining tax.</p>
             </div>
+          </section>
+          <section className="content-card" aria-labelledby="tax-slabs-heading">
+            <h2 id="tax-slabs-heading">New Tax Regime vs Old Tax Regime Slabs (FY 2025-26)</h2>
+            <p>Compare the New Tax Regime (default, standard deduction ₹75,000, Section 87A rebate up to ₹12,00,000 taxable income) against the Old Tax Regime (standard deduction ₹50,000, Section 87A rebate up to ₹5,00,000, Chapter VI-A deductions):</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Income Slab (₹)</th><th>New Regime Rate</th><th>Old Regime Rate (Below 60 yrs)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Up to ₹2,50,000</td><td>Nil</td><td>Nil</td></tr>
+                  <tr><td>₹2,50,001 – ₹4,00,000</td><td>Nil</td><td>5%</td></tr>
+                  <tr><td>₹4,00,001 – ₹5,00,000</td><td>5%</td><td>5%</td></tr>
+                  <tr><td>₹5,00,001 – ₹8,00,000</td><td>5%</td><td>20%</td></tr>
+                  <tr><td>₹8,00,001 – ₹10,00,000</td><td>10%</td><td>20%</td></tr>
+                  <tr><td>₹10,00,001 – ₹12,00,000</td><td>10%</td><td>30%</td></tr>
+                  <tr><td>₹12,00,001 – ₹16,00,000</td><td>15%</td><td>30%</td></tr>
+                  <tr><td>₹16,00,001 – ₹20,00,000</td><td>20%</td><td>30%</td></tr>
+                  <tr><td>₹20,00,001 – ₹24,00,000</td><td>25%</td><td>30%</td></tr>
+                  <tr><td>Above ₹24,00,000</td><td>30%</td><td>30%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED SALARY EXAMPLE (₹12,75,000)</span><p>Under the New Regime (FY 2025-26), a salaried individual earning ₹12,75,000 deducts ₹75,000 standard deduction to reach ₹12,00,000 taxable income—eligible for full Section 87A rebate, resulting in ₹0 income tax.</p></div>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this income tax calculator</h2>

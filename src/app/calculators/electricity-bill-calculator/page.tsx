@@ -96,6 +96,23 @@ export default function ElectricityBillCalculatorPage() {
               <p>Readings 1200 → 1450 give 250 kWh. At ₹6.50/kWh, energy charges are ₹1,625. Adding fixed and meter charges, then tax, produces the estimated total shown in the breakdown.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="elec-table-heading">
+            <h2 id="elec-table-heading">Sample Domestic Electricity Slab Breakdown (350 kWh)</h2>
+            <p>Example progressive slab calculation for 350 units (kWh) consumed in a billing cycle:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Consumption Slab</th><th>Units Billed</th><th>Example Rate (₹/kWh)</th><th>Energy Charge</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>0 – 100 units</td><td>100 kWh</td><td>₹3.50</td><td>₹350.00</td></tr>
+                  <tr><td>101 – 300 units</td><td>200 kWh</td><td>₹6.00</td><td>₹1,200.00</td></tr>
+                  <tr><td>Above 300 units</td><td>50 kWh</td><td>₹8.00</td><td>₹400.00</td></tr>
+                  <tr><td>Total (350 kWh)</td><td>350 kWh</td><td>Blended ₹5.57</td><td>₹1,950.00 + fixed charges</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this electricity bill calculator</h2>
             <ol className="howto-list">

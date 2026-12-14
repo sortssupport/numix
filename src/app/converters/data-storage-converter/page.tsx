@@ -29,6 +29,20 @@ export default function DataStorageConverterPage() {
         <>
           <p>Converted size = amount × (bytes per source unit ÷ bytes per destination unit).</p>
           <p>SI prefixes use powers of 1000. IEC prefixes use powers of 1024. MB ≠ MiB.</p>
+          <div className="table-scroll">
+            <table className="data-table">
+              <thead>
+                <tr><th>Unit</th><th>Decimal SI (×1,000)</th><th>Binary IEC (×1,024)</th><th>Bytes Difference</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1 KB / KiB</td><td>1,000 B</td><td>1,024 B</td><td>+2.4%</td></tr>
+                <tr><td>1 MB / MiB</td><td>1,000,000 B</td><td>1,048,576 B</td><td>+4.9%</td></tr>
+                <tr><td>1 GB / GiB</td><td>1,000,000,000 B</td><td>1,073,741,824 B</td><td>+7.4%</td></tr>
+                <tr><td>1 TB / TiB</td><td>1,000 GB</td><td>1,024 GiB</td><td>+10.0%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Worked Example:</strong> A 500 GB (decimal SI) SSD holds 500 × 10⁹ bytes, which operating systems report as 500,000,000,000 ÷ 1,073,741,824 ≈ 465.66 GiB.</p>
         </>
       )}
       example="1 GB = 1,000,000,000 B. 1 GiB = 1,073,741,824 B. Converting 1 GB → GiB yields about 0.931323 GiB."

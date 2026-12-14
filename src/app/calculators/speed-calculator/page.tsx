@@ -96,6 +96,24 @@ export default function SpeedCalculatorPage() {
               <p>100 km in 2 hours is 50 km/h. That is also 13.8889 m/s and about 31.0686 mph.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="speed-table-heading">
+            <h2 id="speed-table-heading">Speed Unit Conversion Table (km/h, m/s, mph)</h2>
+            <p>Quick-reference equivalents for common road, running, and physics speeds (1 m/s = 3.6 km/h, 1 mph = 1.60934 km/h):</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>km/h</th><th>m/s</th><th>mph</th><th>Typical Context</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>18 km/h</td><td>5.00 m/s</td><td>11.18 mph</td><td>Brisk cycling</td></tr>
+                  <tr><td>36 km/h</td><td>10.00 m/s</td><td>22.37 mph</td><td>Sprint / city traffic</td></tr>
+                  <tr><td>60 km/h</td><td>16.67 m/s</td><td>37.28 mph</td><td>Urban highway</td></tr>
+                  <tr><td>100 km/h</td><td>27.78 m/s</td><td>62.14 mph</td><td>Expressway cruising</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLE</span><p>Driving 240 km in 3 hours 20 minutes (3.333 hours): Average speed = 240 ÷ 3.333 = 72 km/h (20 m/s or 44.74 mph).</p></div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this speed calculator</h2>
             <ol className="howto-list">

@@ -12,8 +12,8 @@ const tool = getTool("discount-calculator")!;
 const canonicalPath = "/calculators/discount-calculator";
 
 export const metadata: Metadata = createRouteMetadata({
-  title: "Discount Calculator",
-  description: "Calculate successive percentage or fixed discounts, total savings, effective discount percentage and optional GST on the sale price in Indian rupees.",
+  title: "Discount Calculator in Rupees (MRP & GST) | NUMIX",
+  description: "Calculate single or double MRP discounts in Indian rupees (₹), total savings, effective discount percentage, and final price after GST. Free and instant.",
   path: canonicalPath,
 });
 
@@ -45,7 +45,7 @@ function safeJson(value: object) {
 }
 
 export default function DiscountCalculatorPage() {
-  const relatedTools = ["percentage-calculator", "gst-calculator", "emi-calculator"]
+  const relatedTools = ["percentage-calculator", "gst-calculator", "emi-calculator", "electricity-bill-calculator", "savings-goal-calculator"]
     .map((slug) => getTool(slug))
     .filter((related) => related !== undefined);
   const structuredData = {
@@ -79,7 +79,7 @@ export default function DiscountCalculatorPage() {
       <Link href="/#tools" className="back-link"><ArrowLeft size={15} /> All tools</Link>
       <div className="tool-page-intro">
         <span className="tool-page-category">Everyday</span>
-        <h1>Discount Calculator</h1>
+        <h1>Discount Calculator in Rupees (₹)</h1>
         <p>Work out successive offers, total savings and the final price in rupees — with optional GST.</p>
       </div>
 
@@ -97,6 +97,27 @@ export default function DiscountCalculatorPage() {
               <span>EXAMPLE</span>
               <p>₹4,999 with 20% off then an extra 5% becomes ₹3,799.24. That is ₹1,199.76 saved — an effective discount of about 24%. Adding 18% GST on the sale price brings the payable amount to ₹4,483.10.</p>
             </div>
+          </section>
+          <section className="content-card" aria-labelledby="discount-table-heading">
+            <h2 id="discount-table-heading">Common MRP Discount Tiers in Rupees (₹)</h2>
+            <p>Quick-reference table showing final prices on a ₹1,000 and ₹5,000 MRP item across popular single and double discount rates:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Discount Offer</th><th>Effective % Off</th><th>Final Price on ₹1,000</th><th>Final Price on ₹5,000</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>10% off</td><td>10.00%</td><td>₹900</td><td>₹4,500</td></tr>
+                  <tr><td>20% off</td><td>20.00%</td><td>₹800</td><td>₹4,000</td></tr>
+                  <tr><td>20% + 10% double discount</td><td>28.00%</td><td>₹720</td><td>₹3,600</td></tr>
+                  <tr><td>30% off</td><td>30.00%</td><td>₹700</td><td>₹3,500</td></tr>
+                  <tr><td>40% + 10% double discount</td><td>46.00%</td><td>₹540</td><td>₹2,700</td></tr>
+                  <tr><td>50% off</td><td>50.00%</td><td>₹500</td><td>₹2,500</td></tr>
+                  <tr><td>70% off</td><td>70.00%</td><td>₹300</td><td>₹1,500</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>MRP + GST WORKED EXAMPLE</span><p>On a ₹4,000 MRP jacket with a 25% + 10% double discount: first 25% off leaves ₹3,000; next 10% off leaves ₹2,700 (₹1,300 saved, 32.5% effective discount). Adding 12% GST (₹324) makes the final bill ₹3,024.</p></div>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this discount calculator</h2>

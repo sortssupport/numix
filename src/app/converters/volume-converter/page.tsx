@@ -29,6 +29,20 @@ export default function VolumeConverterPage() {
         <>
           <p>Converted volume = amount × (litres per source unit ÷ litres per destination unit).</p>
           <p>US and Imperial labels are shown in the selectors and comparison table so the systems stay distinct.</p>
+          <div className="table-scroll">
+            <table className="data-table">
+              <thead>
+                <tr><th>Volume Unit</th><th>Millilitres (mL)</th><th>Litres (L)</th><th>US Gallons</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1 US Cup</td><td>236.59 mL</td><td>0.2366 L</td><td>0.0625 gal</td></tr>
+                <tr><td>1 Litre</td><td>1,000 mL</td><td>1 L</td><td>0.2642 gal</td></tr>
+                <tr><td>1 US Gallon</td><td>3,785.41 mL</td><td>3.7854 L</td><td>1 gal</td></tr>
+                <tr><td>1 Imperial Gallon</td><td>4,546.09 mL</td><td>4.5461 L</td><td>1.2009 US gal</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Worked Example:</strong> 5 US gallons = 5 × 3.785411784 = 18.927 litres. 1 cubic metre (m³) = 1,000 litres.</p>
         </>
       )}
       example="1 L ≈ 0.264172 US gal and ≈ 0.219969 Imp gal. Same litre, different gallon definitions."

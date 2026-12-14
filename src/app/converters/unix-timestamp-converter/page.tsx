@@ -29,6 +29,20 @@ export default function UnixTimestampConverterPage() {
         <>
           <p>Timestamp → date: interpret the number as seconds or milliseconds since the Unix epoch, then format in UTC and local time.</p>
           <p>Date → timestamp: parse the chosen UTC or local wall time with JavaScript Date, then report both second and millisecond epoch values.</p>
+          <div className="table-scroll">
+            <table className="data-table">
+              <thead>
+                <tr><th>Unix Timestamp (Seconds)</th><th>Milliseconds</th><th>UTC Date &amp; Time</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>0</td><td>0</td><td>1970-01-01 00:00:00 UTC (Epoch)</td></tr>
+                <tr><td>1,000,000,000</td><td>1,000,000,000,000</td><td>2001-09-09 01:46:40 UTC</td></tr>
+                <tr><td>1,700,000,000</td><td>1,700,000,000,000</td><td>2023-11-14 22:13:20 UTC</td></tr>
+                <tr><td>1,800,000,000</td><td>1,800,000,000,000</td><td>2027-01-15 08:00:00 UTC</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Worked Example:</strong> A 10-digit timestamp like 1735689600 is in seconds (2025-01-01 00:00:00 UTC), whereas a 13-digit timestamp like 1735689600000 is in milliseconds.</p>
         </>
       )}
       example="Timestamp 0 is 1970-01-01T00:00:00.000Z. 1700000000 seconds is 2023-11-14T22:13:20.000Z."

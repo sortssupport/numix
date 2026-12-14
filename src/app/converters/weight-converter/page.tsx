@@ -12,8 +12,8 @@ const tool = getTool("weight-converter")!;
 const canonicalPath = "/converters/weight-converter";
 
 export const metadata: Metadata = createRouteMetadata({
-  title: "Weight Converter",
-  description: "Convert micrograms, milligrams, grams, kilograms, metric tonnes, ounces, pounds and stone with exact SI-based factors, formula steps and a full conversion table. Free and private.",
+  title: "Weight Converter Online (kg to lbs, g to oz) | NUMIX",
+  description: "Convert kg to lbs, grams to ounces, mg, metric tonnes, quintals, and stone instantly with exact SI factors, worked formulas, and a quick lookup table.",
   path: canonicalPath,
 });
 
@@ -79,7 +79,7 @@ export default function WeightConverterPage() {
       <Link href="/#tools" className="back-link"><ArrowLeft size={15} /> All tools</Link>
       <div className="tool-page-intro">
         <span className="tool-page-category">Converters & Utilities</span>
-        <h1>Weight Converter</h1>
+        <h1>Weight &amp; Mass Converter (kg to lbs)</h1>
         <p>Convert mass between metric and imperial units with exact SI-based factors, a clear formula and a full conversion table.</p>
       </div>
 
@@ -94,6 +94,27 @@ export default function WeightConverterPage() {
               <span>EXAMPLE</span>
               <p>1 kilogram = 2.20462 pounds. The same kilogram is also 1000 g, 1,000,000 mg and about 0.157473 st.</p>
             </div>
+          </section>
+          <section className="content-card" aria-labelledby="weight-table-heading">
+            <h2 id="weight-table-heading">Quick Weight Conversion Table (kg to lbs, g to oz, Quintal)</h2>
+            <p>Reference values for everyday weight and mass conversions using exact SI and avoirdupois factors (1 kg = 2.20462 lbs, 1 oz = 28.3495 g, 1 quintal = 100 kg):</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Metric Weight</th><th>Pounds (lbs)</th><th>Ounces (oz)</th><th>Grams (g)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>100 g</td><td>0.2205 lbs</td><td>3.5274 oz</td><td>100 g</td></tr>
+                  <tr><td>1 kg</td><td>2.2046 lbs</td><td>35.2740 oz</td><td>1,000 g</td></tr>
+                  <tr><td>5 kg</td><td>11.0231 lbs</td><td>176.3698 oz</td><td>5,000 g</td></tr>
+                  <tr><td>10 kg</td><td>22.0462 lbs</td><td>352.7396 oz</td><td>10,000 g</td></tr>
+                  <tr><td>50 kg</td><td>110.2311 lbs</td><td>1,763.6981 oz</td><td>50,000 g</td></tr>
+                  <tr><td>100 kg (1 Quintal)</td><td>220.4623 lbs</td><td>3,527.3962 oz</td><td>100,000 g</td></tr>
+                  <tr><td>1,000 kg (1 Metric Tonne)</td><td>2,204.6226 lbs</td><td>35,273.9619 oz</td><td>1,000,000 g</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLES</span><p><strong>kg to lbs:</strong> 70 kg × 2.2046226 = 154.32 lbs. <strong>Grams to ounces:</strong> 250 g ÷ 28.349523 = 8.82 oz.</p></div>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this weight converter</h2>

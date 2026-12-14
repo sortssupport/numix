@@ -29,6 +29,20 @@ export default function NumberBaseConverterPage() {
         <>
           <p>Parse the input digits in the source base to a BigInt decimal value using positional notation, then emit digits in the destination base by successive division.</p>
           <p>Large integers stay exact because BigInt never uses IEEE-754 floating-point for the conversion.</p>
+          <div className="table-scroll">
+            <table className="data-table">
+              <thead>
+                <tr><th>Decimal (Base 10)</th><th>Binary (Base 2)</th><th>Octal (Base 8)</th><th>Hexadecimal (Base 16)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>10</td><td>1010</td><td>12</td><td>A</td></tr>
+                <tr><td>15</td><td>1111</td><td>17</td><td>F</td></tr>
+                <tr><td>42</td><td>101010</td><td>52</td><td>2A</td></tr>
+                <tr><td>255</td><td>11111111</td><td>377</td><td>FF</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Worked Example:</strong> Converting decimal 255 to hex: 255 ÷ 16 = 15 remainder 15 (F), so 255₁₀ = FF₁₆.</p>
         </>
       )}
       example="Decimal 255 is hexadecimal FF, octal 377 and binary 11111111. Custom base 36 can use digits 0–9 and A–Z."

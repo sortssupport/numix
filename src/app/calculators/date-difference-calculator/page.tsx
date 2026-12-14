@@ -96,6 +96,24 @@ export default function DateDifferenceCalculatorPage() {
               <p>From 1 January 2024 to 8 January 2024 is 7 days (or 8 with the end date included). From 29 February 2024 plus one year lands on 28 February 2025 because 2025 is not a leap year.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="date-table-heading">
+            <h2 id="date-table-heading">Common Date Span &amp; Business Day Reference</h2>
+            <p>Quick-reference calendar spans and approximate working-day counts (assuming a 5-day Monday–Friday workweek):</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Calendar Period</th><th>Total Days</th><th>Approx. Weekdays (Mon–Fri)</th><th>Weekend Days</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1 Week</td><td>7 days</td><td>5 weekdays</td><td>2 days</td></tr>
+                  <tr><td>30-Day Notice</td><td>30 days</td><td>21–22 weekdays</td><td>8–9 days</td></tr>
+                  <tr><td>90-Day Quarter</td><td>90 days</td><td>64–65 weekdays</td><td>25–26 days</td></tr>
+                  <tr><td>1 Standard Year</td><td>365 days</td><td>260–261 weekdays</td><td>104–105 days</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLE</span><p>Between 1 March 2026 and 15 April 2026: The span is 45 calendar days (6 weeks and 3 days), containing 33 weekdays and 12 weekend days.</p></div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this date calculator</h2>
             <ol className="howto-list">

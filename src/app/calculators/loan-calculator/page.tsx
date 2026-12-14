@@ -45,7 +45,7 @@ function safeJson(value: object) {
 }
 
 export default function LoanCalculatorPage() {
-  const relatedTools = ["emi-calculator", "interest-calculator", "compound-interest-calculator"]
+  const relatedTools = ["emi-calculator", "interest-calculator", "compound-interest-calculator", "electricity-bill-calculator", "salary-calculator"]
     .map((slug) => getTool(slug))
     .filter((related) => related !== undefined);
   const structuredData = {

@@ -12,8 +12,8 @@ const tool = getTool("length-converter")!;
 const canonicalPath = "/converters/length-converter";
 
 export const metadata: Metadata = createRouteMetadata({
-  title: "Length Converter",
-  description: "Convert millimetres, centimetres, metres, kilometres, inches, feet, yards, miles and nautical miles instantly with exact constants, formula steps and an all-unit table. Free and private.",
+  title: "Length Converter Online (cm to inches, ft to m) | NUMIX",
+  description: "Convert cm to inches, feet to meters, km to miles, mm to cm, yards, and nautical miles instantly with exact conversion formulas and a reference table.",
   path: canonicalPath,
 });
 
@@ -79,7 +79,7 @@ export default function LengthConverterPage() {
       <Link href="/#tools" className="back-link"><ArrowLeft size={15} /> All tools</Link>
       <div className="tool-page-intro">
         <span className="tool-page-category">Converters & Utilities</span>
-        <h1>Length Converter</h1>
+        <h1>Length &amp; Distance Converter (cm to inches)</h1>
         <p>Convert between metric and imperial lengths with exact constants, a clear formula and a full unit comparison table.</p>
       </div>
 
@@ -94,6 +94,26 @@ export default function LengthConverterPage() {
               <span>EXAMPLE</span>
               <p>1 metre = 3.28084 feet. The same metre is also 100 cm, 1000 mm, 39.3701 in and about 0.00054 nmi.</p>
             </div>
+          </section>
+          <section className="content-card" aria-labelledby="length-table-heading">
+            <h2 id="length-table-heading">Quick Length Conversion Table (cm to inches, ft to m, km to miles)</h2>
+            <p>Exact international length equivalents (1 inch = 2.54 cm, 1 foot = 0.3048 m, 1 mile = 1.609344 km, 1 cm = 10 mm):</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Unit</th><th>Equivalent Value</th><th>Common Use</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>10 mm</td><td>1 cm (0.3937 inches)</td><td>Ruler &amp; hardware sizing</td></tr>
+                  <tr><td>1 cm</td><td>0.3937 inches</td><td>Height &amp; product dimensions</td></tr>
+                  <tr><td>12 inches</td><td>1 foot (30.48 cm)</td><td>Height &amp; room measurements</td></tr>
+                  <tr><td>1 foot</td><td>0.3048 meters</td><td>Real estate &amp; construction</td></tr>
+                  <tr><td>1 meter</td><td>3.2808 feet (39.37 inches)</td><td>Metric standard length</td></tr>
+                  <tr><td>1 km</td><td>0.6214 miles (1,000 m)</td><td>Road &amp; running distances</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLES</span><p><strong>cm to inches:</strong> 175 cm ÷ 2.54 = 68.90 inches (5 ft 8.9 in). <strong>km to miles:</strong> 10 km × 0.621371 = 6.21 miles.</p></div>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this length converter</h2>

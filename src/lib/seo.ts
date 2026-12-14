@@ -20,6 +20,7 @@ function isToolPath(path: string) {
 }
 
 function seoTitle(title: string, path: string) {
+  if (title.includes("| NUMIX")) return title;
   if (path === "/") return `${title} | NUMIX Tools`;
   // About, Contact, policy pages and the site map.
   if (!isToolPath(path)) return `${title} | NUMIX Calculators & Converters`;
@@ -38,15 +39,15 @@ function seoTitle(title: string, path: string) {
 
 function seoDescription(description: string, path: string) {
   const normalized = description.replace(/\s+/g, " ").trim();
-  if (normalized.length <= 160 && (normalized.length >= 140 || !isToolPath(path))) return normalized;
-  if (normalized.length < 140) {
-    const expanded = `${normalized} Free to use, with results shown instantly in your browser.`;
-    return expanded.length <= 160 ? expanded : `${expanded.slice(0, 157).trimEnd()}...`;
+  if (normalized.length <= 155 && (normalized.length >= 135 || !isToolPath(path))) return normalized;
+  if (normalized.length < 135) {
+    const expanded = `${normalized} Free, instant and private.`;
+    return expanded.length <= 155 ? expanded : normalized;
   }
-  const shortened = normalized.slice(0, 157);
+  const shortened = normalized.slice(0, 155);
   const boundary = shortened.lastIndexOf(" ");
-  const clipped = shortened.slice(0, boundary > 140 ? boundary : 157).trimEnd();
-  return `${clipped.replace(/[.,;:!?-]+$/, "")}...`;
+  const clipped = shortened.slice(0, boundary > 130 ? boundary : 155).trimEnd();
+  return clipped.replace(/[.,;:!?-]+$/, "") + ".";
 }
 
 export function createRouteMetadata({ title, description, path }: RouteMetadataInput): Metadata {
@@ -110,6 +111,22 @@ export function createSiteData() {
         description: "Free online calculators and converters for everyday sums: EMI, GST, income tax, salary, age, BMI, units and currency.",
         inLanguage: "en-IN",
         publisher: { "@id": `${SITE_URL}/#organization` },
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${SITE_URL}/#tools-list`,
+        name: "NUMIX Online Calculators and Unit Converters",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "GST Calculator Online (India)", url: `${SITE_URL}/calculators/gst-calculator` },
+          { "@type": "ListItem", position: 2, name: "Online Income Tax Calculator India", url: `${SITE_URL}/calculators/income-tax-calculator` },
+          { "@type": "ListItem", position: 3, name: "EMI Calculator", url: `${SITE_URL}/calculators/emi-calculator` },
+          { "@type": "ListItem", position: 4, name: "Salary Calculator India", url: `${SITE_URL}/calculators/salary-calculator` },
+          { "@type": "ListItem", position: 5, name: "Discount Calculator in Rupees", url: `${SITE_URL}/calculators/discount-calculator` },
+          { "@type": "ListItem", position: 6, name: "Weight Converter (kg to lbs)", url: `${SITE_URL}/converters/weight-converter` },
+          { "@type": "ListItem", position: 7, name: "Length Converter (cm to inches)", url: `${SITE_URL}/converters/length-converter` },
+          { "@type": "ListItem", position: 8, name: "Area Unit Converter (sq ft to sq m)", url: `${SITE_URL}/converters/area-converter` },
+          { "@type": "ListItem", position: 9, name: "Currency Converter", url: `${SITE_URL}/converters/currency-converter` },
+        ],
       },
     ],
   };

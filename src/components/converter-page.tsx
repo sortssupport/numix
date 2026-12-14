@@ -14,6 +14,7 @@ function safeJson(value: object) {
 
 export function ConverterToolPage({
   slug,
+  heading,
   canonicalPath,
   intro,
   category = "Converters & Utilities",
@@ -28,6 +29,7 @@ export function ConverterToolPage({
   children,
 }: {
   slug: string;
+  heading?: string;
   canonicalPath: string;
   intro: string;
   category?: string;
@@ -77,7 +79,7 @@ export function ConverterToolPage({
       <Link href="/#tools" className="back-link"><ArrowLeft size={15} /> All tools</Link>
       <div className="tool-page-intro">
         <span className="tool-page-category">{category}</span>
-        <h1>{tool.name}</h1>
+        <h1>{heading ?? tool.name}</h1>
         <p>{intro}</p>
       </div>
 

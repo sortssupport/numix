@@ -29,6 +29,21 @@ export default function TemperatureConverterPage() {
         <>
           <p>Convert the input to Celsius, then convert Celsius to the destination scale.</p>
           <p>°F = °C × 9/5 + 32 · K = °C + 273.15</p>
+          <div className="table-scroll">
+            <table className="data-table">
+              <thead>
+                <tr><th>Reference Point</th><th>Celsius (°C)</th><th>Fahrenheit (°F)</th><th>Kelvin (K)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Absolute zero</td><td>−273.15 °C</td><td>−459.67 °F</td><td>0 K</td></tr>
+                <tr><td>Water freezing</td><td>0 °C</td><td>32 °F</td><td>273.15 K</td></tr>
+                <tr><td>Room temperature</td><td>25 °C</td><td>77 °F</td><td>298.15 K</td></tr>
+                <tr><td>Normal body temp</td><td>37 °C</td><td>98.6 °F</td><td>310.15 K</td></tr>
+                <tr><td>Water boiling</td><td>100 °C</td><td>212 °F</td><td>373.15 K</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Worked Example:</strong> To convert 30 °C to Fahrenheit: (30 × 9 ÷ 5) + 32 = 54 + 32 = 86 °F. To convert 98.6 °F to Celsius: (98.6 − 32) × 5 ÷ 9 = 37 °C.</p>
         </>
       )}
       example="0 °C = 32 °F = 273.15 K. −40 °C = −40 °F."

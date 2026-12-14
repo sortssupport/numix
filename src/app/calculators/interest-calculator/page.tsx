@@ -97,6 +97,24 @@ export default function InterestCalculatorPage() {
               <p>Investment: ₹1,00,000 at 7.5% for 2 years → interest ₹15,000; total ₹1,15,000. Borrowing: ₹50,000 at 12% for 18 months → time = 1.5 years; interest ₹9,000; total ₹59,000.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="si-table-heading">
+            <h2 id="si-table-heading">Simple Interest Quick-Reference Table (₹1,00,000 Principal)</h2>
+            <p>See how simple interest grows over 1, 3, and 5 years at common annual interest rates on a ₹1,00,000 principal (without compounding):</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Annual Rate</th><th>1 Year Interest</th><th>3 Years Interest</th><th>5 Years Interest</th><th>Total After 5 Years</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>6.0% p.a.</td><td>₹6,000</td><td>₹18,000</td><td>₹30,000</td><td>₹1,30,000</td></tr>
+                  <tr><td>7.5% p.a.</td><td>₹7,500</td><td>₹22,500</td><td>₹37,500</td><td>₹1,37,500</td></tr>
+                  <tr><td>9.0% p.a.</td><td>₹9,000</td><td>₹27,000</td><td>₹45,000</td><td>₹1,45,000</td></tr>
+                  <tr><td>12.0% p.a.</td><td>₹12,000</td><td>₹36,000</td><td>₹60,000</td><td>₹1,60,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLE (ACTUAL/365)</span><p>Borrowing ₹50,000 at 10% p.a. for 146 days: Interest = 50,000 × 0.10 × (146 ÷ 365) = ₹2,000. Total repayment = ₹52,000.</p></div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this simple interest calculator</h2>
             <ol className="howto-list">

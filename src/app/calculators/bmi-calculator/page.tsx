@@ -95,6 +95,24 @@ export default function BmiCalculatorPage() {
               <p>At 70 kg and 175 cm, BMI = 70 ÷ (1.75)<sup>2</sup> ≈ 22.9, which sits in the adult healthy-weight band (18.5–24.9).</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="bmi-table-heading">
+            <h2 id="bmi-table-heading">WHO Adult BMI Categories Reference Table</h2>
+            <p>Standard World Health Organization (WHO) Body Mass Index classifications for adults aged 20 and above:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>BMI Range (kg/m²)</th><th>WHO Category</th><th>Healthy Weight (170 cm / 5&apos;7&quot;)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Below 18.5</td><td>Underweight</td><td>Under 53.5 kg</td></tr>
+                  <tr><td>18.5 – 24.9</td><td>Normal weight</td><td>53.5 – 72.0 kg</td></tr>
+                  <tr><td>25.0 – 29.9</td><td>Overweight</td><td>72.3 – 86.4 kg</td></tr>
+                  <tr><td>30.0 and above</td><td>Obesity</td><td>86.7 kg and above</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLE</span><p>For a person weighing 68 kg at 1.72 m (172 cm) height: BMI = 68 ÷ (1.72 × 1.72) = 68 ÷ 2.9584 = 22.99 kg/m² (Normal weight).</p></div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this BMI calculator</h2>
             <ol className="howto-list">

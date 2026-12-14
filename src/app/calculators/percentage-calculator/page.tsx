@@ -99,6 +99,26 @@ export default function PercentageCalculatorPage() {
               <p>15% of 200 is 30. 30 is 15% of 200. Raising 80 to 100 is a 25% increase. Adding 15% to 200 gives 230.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="pct-table-heading">
+            <h2 id="pct-table-heading">Quick Percentage &amp; Fraction Reference Table</h2>
+            <p>Common percentage-to-decimal and fraction equivalents for fast mental math and worked rupee examples:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Percentage</th><th>Decimal</th><th>Fraction</th><th>Value of ₹2,000</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>5%</td><td>0.05</td><td>1 / 20</td><td>₹100</td></tr>
+                  <tr><td>10%</td><td>0.10</td><td>1 / 10</td><td>₹200</td></tr>
+                  <tr><td>15%</td><td>0.15</td><td>3 / 20</td><td>₹300</td></tr>
+                  <tr><td>20%</td><td>0.20</td><td>1 / 5</td><td>₹400</td></tr>
+                  <tr><td>25%</td><td>0.25</td><td>1 / 4</td><td>₹500</td></tr>
+                  <tr><td>50%</td><td>0.50</td><td>1 / 2</td><td>₹1,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>WORKED EXAMPLE</span><p><strong>Percentage Increase:</strong> A salary rising from ₹40,000 to ₹46,000 is an increase of (6,000 ÷ 40,000) × 100 = 15%.</p></div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this percentage calculator</h2>
             <ol className="howto-list">

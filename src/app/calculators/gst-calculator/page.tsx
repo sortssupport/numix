@@ -12,8 +12,8 @@ const tool = getTool("gst-calculator")!;
 const canonicalPath = "/calculators/gst-calculator";
 
 export const metadata: Metadata = createRouteMetadata({
-  title: "GST Calculator India",
-  description: "Add or remove GST with an itemized CGST, SGST or IGST breakdown. Includes selectable example rates, accurate reverse GST, and Indian rupee formatting.",
+  title: "GST Calculator Online India (5%, 12%, 18%, 28%) | NUMIX",
+  description: "Calculate GST online in rupees—add or remove 5%, 12%, 18% or 28% GST with itemized CGST, SGST and IGST breakdowns, reverse GST formulas, and slab tables.",
   path: canonicalPath,
 });
 
@@ -45,7 +45,7 @@ function safeJson(value: object) {
 }
 
 export default function GstCalculatorPage() {
-  const relatedTools = ["emi-calculator", "income-tax-calculator", "interest-calculator"]
+  const relatedTools = ["emi-calculator", "income-tax-calculator", "interest-calculator", "electricity-bill-calculator", "discount-calculator"]
     .map((slug) => getTool(slug))
     .filter((related) => related !== undefined);
   const structuredData = {
@@ -79,7 +79,7 @@ export default function GstCalculatorPage() {
       <Link href="/#tools" className="back-link"><ArrowLeft size={15} /> All tools</Link>
       <div className="tool-page-intro">
         <span className="tool-page-category">Financial</span>
-        <h1>GST Calculator</h1>
+        <h1>GST Calculator Online (India)</h1>
         <p>Calculate GST in rupees with an itemized CGST, SGST or IGST breakdown. Add tax to a price or accurately remove GST from an inclusive total.</p>
       </div>
 
@@ -96,6 +96,26 @@ export default function GstCalculatorPage() {
             <p><strong>Remove GST:</strong> taxable value = GST-inclusive amount ÷ (1 + rate ÷ 100); GST amount = inclusive amount − taxable value. This reverse formula correctly extracts tax from an inclusive amount.</p>
             <p><strong>Tax components:</strong> intra-state GST is divided into equal CGST and SGST components; inter-state GST is shown as IGST.</p>
             <div className="example-box"><span>EXAMPLE</span><p>At an 18% example rate, ₹1,000 before tax becomes ₹1,180. If ₹1,180 already includes 18% GST, the taxable value is ₹1,000 and the included GST is ₹180.</p></div>
+          </section>
+          <section className="content-card" aria-labelledby="gst-slabs-heading">
+            <h2 id="gst-slabs-heading">Indian GST Slabs Quick-Reference Table</h2>
+            <p>Use this reference table to compare intra-state (CGST + SGST) and inter-state (IGST) splits on a ₹1,000 taxable value, plus worked inclusive and exclusive GST examples in rupees:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>GST Slab</th><th>CGST (Intra-State)</th><th>SGST (Intra-State)</th><th>IGST (Inter-State)</th><th>Total on ₹1,000</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>0% (Exempt)</td><td>0% (₹0)</td><td>0% (₹0)</td><td>0% (₹0)</td><td>₹1,000</td></tr>
+                  <tr><td>5% GST</td><td>2.5% (₹25)</td><td>2.5% (₹25)</td><td>5% (₹50)</td><td>₹1,050</td></tr>
+                  <tr><td>12% GST</td><td>6% (₹60)</td><td>6% (₹60)</td><td>12% (₹120)</td><td>₹1,120</td></tr>
+                  <tr><td>18% GST</td><td>9% (₹90)</td><td>9% (₹90)</td><td>18% (₹180)</td><td>₹1,180</td></tr>
+                  <tr><td>28% GST</td><td>14% (₹140)</td><td>14% (₹140)</td><td>28% (₹280)</td><td>₹1,280</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="example-box"><span>EXCLUSIVE GST EXAMPLE</span><p>For a ₹25,000 laptop billed intra-state at 18% GST: CGST (9%) = ₹2,250, SGST (9%) = ₹2,250, Total GST = ₹4,500, Final Invoice = ₹29,500.</p></div>
+            <div className="example-box"><span>INCLUSIVE GST EXAMPLE</span><p>For a ₹5,600 hotel bill inclusive of 12% GST: Taxable value = ₹5,600 ÷ 1.12 = ₹5,000. Included GST = ₹600 (₹300 CGST + ₹300 SGST, or ₹600 IGST).</p></div>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this GST calculator</h2>

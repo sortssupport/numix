@@ -78,20 +78,30 @@ const categoryColors: Record<string, string> = {
   "Converters & Utilities": "green",
 };
 
+const KEYWORD_ANCHORS: Record<string, string> = {
+  "gst-calculator": "GST Calculator Online (India)",
+  "income-tax-calculator": "Online Income Tax Calculator India",
+  "discount-calculator": "Discount Calculator in Rupees",
+  "weight-converter": "Weight Converter (kg to lbs)",
+  "length-converter": "Length Converter (cm to inches)",
+  "area-converter": "Area Unit Converter (sq ft to sq m)",
+};
+
 function ToolCard({ slug }: { slug: string }) {
   const tool = getTool(slug);
   if (!tool) return null;
   const Icon = iconMap[tool.icon] ?? CalculatorIcon;
+  const anchorText = KEYWORD_ANCHORS[tool.slug] ?? tool.name;
   return (
-    <Link className="tool-card" href={getToolHref(tool.slug)}>
+    <article className="tool-card">
       <div className={`tool-icon ${categoryColors[tool.category]}`}>
         <Icon size={20} strokeWidth={1.9} />
       </div>
       <span className="tool-category">{tool.category}</span>
-      <h3>{tool.name}</h3>
+      <h3><Link href={getToolHref(tool.slug)}>{anchorText}</Link></h3>
       <p>{tool.description}</p>
-      <span className="tool-card-link">Open tool <ArrowRight size={15} /></span>
-    </Link>
+      <Link className="tool-card-link" href={getToolHref(tool.slug)} aria-label={`Open ${anchorText}`}>Open tool <ArrowRight size={15} /></Link>
+    </article>
   );
 }
 

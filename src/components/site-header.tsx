@@ -9,10 +9,14 @@ import { SITE_NAME } from "@/lib/site";
 
 const links = [
   { label: "Home", href: "/" },
-  { label: "Calculators", href: "/#calculators" },
-  { label: "Converters", href: "/#converters" },
-  { label: "About Us", href: "/about" },
-  { label: "Contact Us", href: "/contact" },
+  { label: "GST Calculator", href: "/calculators/gst-calculator" },
+  { label: "Income Tax", href: "/calculators/income-tax-calculator" },
+  { label: "EMI Calculator", href: "/calculators/emi-calculator" },
+  { label: "Salary Calculator", href: "/calculators/salary-calculator" },
+  { label: "Weight Converter", href: "/converters/weight-converter" },
+  { label: "Length Converter", href: "/converters/length-converter" },
+  { label: "Area Converter", href: "/converters/area-converter" },
+  { label: "Currency", href: "/converters/currency-converter" },
 ];
 
 export function SiteHeader() {
