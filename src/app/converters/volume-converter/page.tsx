@@ -42,7 +42,7 @@ export default function VolumeConverterPage() {
               </tbody>
             </table>
           </div>
-          <p><strong>Worked Example:</strong> 5 US gallons = 5 × 3.785411784 = 18.927 litres. 1 cubic metre (m³) = 1,000 litres.</p>
+          <p><strong>Worked Example:</strong> 5 US gallons = 5 × 3.785411784 = 18.927 litres. 1 cubic metre (m³) = 1,000 litres. Always check whether a recipe or fuel spec uses US or Imperial gallons.</p>
         </>
       )}
       example="1 L ≈ 0.264172 US gal and ≈ 0.219969 Imp gal. Same litre, different gallon definitions."

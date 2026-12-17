@@ -112,6 +112,7 @@ export default function BmiCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>WORKED EXAMPLE</span><p>For a person weighing 68 kg at 1.72 m (172 cm) height: BMI = 68 ÷ (1.72 × 1.72) = 68 ÷ 2.9584 = 22.99 kg/m² (Normal weight).</p></div>
+            <p><strong>Limitations of BMI:</strong> BMI is a fast screening metric, not a direct measure of body fat or muscle mass. Athletes with high muscle mass may score in the overweight range despite low body fat.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this BMI calculator</h2>

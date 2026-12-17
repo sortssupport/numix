@@ -109,6 +109,7 @@ export default function AgeCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>WORKED EXAMPLE</span><p>Born on 15 August 1998 and checked on 14 December 2026: Exact age is 28 years, 3 months, and 29 days (over 10,348 days lived). If born on 29 February in a leap year, non-leap-year birthdays are celebrated on 28 February or 1 March depending on local convention.</p></div>
+            <p><strong>Practical uses for exact age calculation:</strong> Exact age in years, months, and days is frequently required for Indian government exam eligibility cutoffs (UPSC, SSC, banking), school admissions, passport and visa applications, retirement planning, and insurance underwriting. Unlike rough 365-day division, this calculator accounts for actual month lengths (28, 29, 30, or 31 days) and leap years between your date of birth and the target date. You can also set a custom future or past target date to check your exact age on an upcoming exam date or historical milestone.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this tool</h2>

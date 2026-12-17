@@ -44,6 +44,7 @@ export default function AreaConverterPage() {
             </table>
           </div>
           <p><strong>Indian Land Units Note:</strong> 1 Gaj = 1 sq yard (9 sq ft). Regional units like <em>Bigha</em> and <em>Kanal</em> vary by state (for example, 1 Kanal = 5,445 sq ft in Punjab/Haryana; 1 Pucca Bigha = 27,225 sq ft in UP/Rajasthan). Convert to sq ft or sq m first for exact comparisons.</p>
+          <p><strong>Real Estate Tip:</strong> Always verify whether a property listing quotes carpet area, built-up area, or super built-up area before converting between sq ft and sq m.</p>
         </>
       )}
       example="1 m² = 10.7639 ft². The same area is also 10,000 cm² and about 0.000247105 acres."

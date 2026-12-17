@@ -114,6 +114,7 @@ export default function InterestCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>WORKED EXAMPLE (ACTUAL/365)</span><p>Borrowing ₹50,000 at 10% p.a. for 146 days: Interest = 50,000 × 0.10 × (146 ÷ 365) = ₹2,000. Total repayment = ₹52,000.</p></div>
+            <p><strong>When to use Simple Interest vs Compound Interest:</strong> Simple interest is commonly used for short-term personal loans, gold loans, bridge financing, and fixed-tenure deposits where interest is paid out rather than reinvested. Because interest is always calculated on the original principal alone, the interest earned or owed each year stays constant. If your loan or investment reinvests interest into the balance, use our Compound Interest Calculator instead.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this simple interest calculator</h2>

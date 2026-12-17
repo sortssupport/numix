@@ -45,7 +45,7 @@ function safeJson(value: object) {
 }
 
 export default function DateDifferenceCalculatorPage() {
-  const relatedTools = ["age-calculator", "time-calculator", "bmi-calculator"]
+  const relatedTools = ["age-calculator", "time-calculator", "bmi-calculator", "time-zone-converter", "speed-calculator"]
     .map((slug) => getTool(slug))
     .filter((related) => related !== undefined);
   const structuredData = {
@@ -113,6 +113,7 @@ export default function DateDifferenceCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>WORKED EXAMPLE</span><p>Between 1 March 2026 and 15 April 2026: The span is 45 calendar days (6 weeks and 3 days), containing 33 weekdays and 12 weekend days.</p></div>
+            <p><strong>Common uses:</strong> Track notice periods, project deadlines, visa stay limits, invoice due dates, and exact contract durations without manual calendar counting.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this date calculator</h2>

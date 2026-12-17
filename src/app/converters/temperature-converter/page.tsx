@@ -44,6 +44,8 @@ export default function TemperatureConverterPage() {
             </table>
           </div>
           <p><strong>Worked Example:</strong> To convert 30 °C to Fahrenheit: (30 × 9 ÷ 5) + 32 = 54 + 32 = 86 °F. To convert 98.6 °F to Celsius: (98.6 − 32) × 5 ÷ 9 = 37 °C.</p>
+          <p><strong>Understanding the three temperature scales:</strong> Celsius (°C) is the metric standard used worldwide for weather forecasts, cooking, and everyday science, with 0 °C as the freezing point of water and 100 °C as its boiling point at standard atmospheric pressure. Fahrenheit (°F) is used primarily in the United States for weather, oven temperatures, and body temperature, where 32 °F is freezing and 212 °F is boiling. Kelvin (K) is the SI base unit for thermodynamic temperature used in physics, chemistry, and engineering; it starts at absolute zero (0 K = −273.15 °C), the theoretical point where all thermal motion ceases, and uses the same degree interval as Celsius.</p>
+          <p><strong>Quick mental estimation trick:</strong> To roughly convert Celsius to Fahrenheit in your head, double the Celsius value and add 30 (e.g., 20 °C × 2 + 30 = 70 °F, compared to the exact 68 °F). For precise baking, medical fever checks (37 °C = 98.6 °F), or laboratory work, always use the exact linear formula above. Note that −40 °C and −40 °F are the exact same temperature.</p>
         </>
       )}
       example="0 °C = 32 °F = 273.15 K. −40 °C = −40 °F."

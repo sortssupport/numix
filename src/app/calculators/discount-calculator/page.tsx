@@ -118,6 +118,7 @@ export default function DiscountCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>MRP + GST WORKED EXAMPLE</span><p>On a ₹4,000 MRP jacket with a 25% + 10% double discount: first 25% off leaves ₹3,000; next 10% off leaves ₹2,700 (₹1,300 saved, 32.5% effective discount). Adding 12% GST (₹324) makes the final bill ₹3,024.</p></div>
+            <p><strong>Why double discounts are smaller than they look:</strong> Retailers often advertise "30% + 20% off", which equals an effective 44% discount rather than 50% because the second discount applies to the already reduced price.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this discount calculator</h2>

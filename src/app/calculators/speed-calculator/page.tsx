@@ -113,6 +113,7 @@ export default function SpeedCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>WORKED EXAMPLE</span><p>Driving 240 km in 3 hours 20 minutes (3.333 hours): Average speed = 240 ÷ 3.333 = 72 km/h (20 m/s or 44.74 mph).</p></div>
+            <p><strong>Understanding average speed vs instantaneous speed:</strong> This calculator computes average speed across an entire trip (total distance ÷ total elapsed time). For road trips, remember to include rest stops in your elapsed time if you want realistic arrival estimates. In physics and engineering, converting km/h to m/s (divide by 3.6) is essential before plugging values into kinetic energy or momentum formulas.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this speed calculator</h2>

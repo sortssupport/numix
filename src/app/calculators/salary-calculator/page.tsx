@@ -97,6 +97,23 @@ export default function SalaryCalculatorPage() {
               <p>A ₹12,00,000 CTC with ₹1,800 employer PF and ₹1,800 employee PF each month, plus ₹200 professional tax, leaves an estimated monthly gross near ₹98,200 and take-home near ₹96,200 before any income-tax estimate.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="salary-table-heading">
+            <h2 id="salary-table-heading">CTC vs Monthly Take-Home Breakdown (Illustrative)</h2>
+            <p>Approximate monthly take-home salary in India under the New Tax Regime (assuming 40% basic pay, 12% employee PF, and ₹200/month professional tax):</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Annual CTC</th><th>Gross Monthly</th><th>Employee PF (12% Basic)</th><th>Professional Tax</th><th>Est. Monthly Take-Home</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>₹6,00,000 (6 LPA)</td><td>₹47,600</td><td>₹2,400</td><td>₹200</td><td>~₹45,000</td></tr>
+                  <tr><td>₹10,00,000 (10 LPA)</td><td>₹79,333</td><td>₹4,000</td><td>₹200</td><td>~₹75,133</td></tr>
+                  <tr><td>₹15,00,000 (15 LPA)</td><td>₹1,19,000</td><td>₹6,000</td><td>₹200</td><td>~₹1,04,500 (after TDS)</td></tr>
+                  <tr><td>₹20,00,000 (20 LPA)</td><td>₹1,58,667</td><td>₹8,000</td><td>₹200</td><td>~₹1,33,000 (after TDS)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this salary calculator</h2>
             <ol className="howto-list">

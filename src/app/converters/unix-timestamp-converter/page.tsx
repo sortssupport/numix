@@ -17,7 +17,7 @@ export default function UnixTimestampConverterPage() {
       slug="unix-timestamp-converter"
       canonicalPath={canonicalPath}
       intro="Convert Unix timestamps to readable dates and dates back to Unix time. Seconds and milliseconds are chosen explicitly — never swapped silently."
-      relatedSlugs={["time-zone-converter", "date-difference-calculator", "time-calculator"]}
+      relatedSlugs={["time-zone-converter", "data-storage-converter", "number-base-converter"]}
       faqs={[
         { question: "What is a Unix timestamp?", answer: "The number of seconds (or milliseconds) since 1970-01-01 00:00:00 UTC." },
         { question: "How do I avoid confusing seconds and milliseconds?", answer: "Choose the unit explicitly. Values that look like the other unit show a warning, but the converter never auto-switches units." },
@@ -43,6 +43,8 @@ export default function UnixTimestampConverterPage() {
             </table>
           </div>
           <p><strong>Worked Example:</strong> A 10-digit timestamp like 1735689600 is in seconds (2025-01-01 00:00:00 UTC), whereas a 13-digit timestamp like 1735689600000 is in milliseconds.</p>
+          <p><strong>What is a Unix timestamp (Epoch time)?</strong> A Unix timestamp counts the number of seconds (or milliseconds) that have elapsed since 00:00:00 UTC on 1 January 1970, excluding leap seconds. Because it is a single integer independent of time zones and daylight saving rules, databases, REST APIs, JWT tokens, server logs, and distributed systems store dates as Unix timestamps and convert them to local time only when displaying them to users.</p>
+          <p><strong>Seconds vs Milliseconds in practice:</strong> Languages like Python, PHP, Go, and C/Unix `time()` typically return 10-digit seconds, while JavaScript (`Date.now()`), Java (`System.currentTimeMillis()`), and many JSON APIs use 13-digit milliseconds. Mixing the two is one of the most common bugs in web development—passing seconds where milliseconds are expected produces dates in January 1970, while passing milliseconds as seconds produces dates thousands of years in the future. This converter keeps both units explicit so you can debug API payloads, cron schedules, and log entries accurately.</p>
         </>
       )}
       example="Timestamp 0 is 1970-01-01T00:00:00.000Z. 1700000000 seconds is 2023-11-14T22:13:20.000Z."

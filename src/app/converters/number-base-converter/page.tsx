@@ -43,6 +43,8 @@ export default function NumberBaseConverterPage() {
             </table>
           </div>
           <p><strong>Worked Example:</strong> Converting decimal 255 to hex: 255 ÷ 16 = 15 remainder 15 (F), so 255₁₀ = FF₁₆.</p>
+          <p><strong>Why programmers and engineers use multiple number bases:</strong> Computers store and process all data in binary (base 2, digits 0–1), but long binary strings are hard for humans to read. Hexadecimal (base 16, digits 0–9 and A–F) groups every 4 binary bits into a single character, making it ideal for memory addresses, CSS color codes (`#0A1440`), MAC addresses, and byte-level debugging. Octal (base 8, digits 0–7) groups 3 bits per digit and is still widely used for Unix/Linux file permissions (`chmod 755`).</p>
+          <p><strong>Exact BigInt precision:</strong> Standard 64-bit floating-point numbers lose integer precision above 2⁵³ − 1 (9,007,199,254,740,991). This converter uses JavaScript `BigInt` arithmetic so arbitrarily large 64-bit, 128-bit, or 256-bit integers convert cleanly across binary, octal, decimal, hexadecimal, and custom bases up to base 36 without rounding.</p>
         </>
       )}
       example="Decimal 255 is hexadecimal FF, octal 377 and binary 11111111. Custom base 36 can use digits 0–9 and A–Z."

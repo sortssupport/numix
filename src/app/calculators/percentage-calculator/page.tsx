@@ -118,6 +118,7 @@ export default function PercentageCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>WORKED EXAMPLE</span><p><strong>Percentage Increase:</strong> A salary rising from ₹40,000 to ₹46,000 is an increase of (6,000 ÷ 40,000) × 100 = 15%.</p></div>
+            <p><strong>Common everyday percentage scenarios:</strong> Use X% of Y for tips, commissions, and tax estimates; use percentage increase or decrease for salary hikes, rent revisions, and stock price changes; and use reverse percentage when you know the final price after a markup or discount and need to recover the original base amount.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this percentage calculator</h2>

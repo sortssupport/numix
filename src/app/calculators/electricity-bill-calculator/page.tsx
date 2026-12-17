@@ -45,7 +45,7 @@ function safeJson(value: object) {
 }
 
 export default function ElectricityBillCalculatorPage() {
-  const relatedTools = ["percentage-calculator", "gst-calculator", "loan-calculator"]
+  const relatedTools = ["percentage-calculator", "gst-calculator", "loan-calculator", "temperature-converter", "data-storage-converter"]
     .map((slug) => getTool(slug))
     .filter((related) => related !== undefined);
   const structuredData = {

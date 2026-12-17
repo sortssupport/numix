@@ -106,6 +106,7 @@ export default function SavingsGoalCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>WORKED EXAMPLE</span><p>With ₹1,00,000 already saved toward a ₹6,00,000 emergency fund and ₹20,000/month contributions at 6% p.a., you reach the target in about 24 months.</p></div>
+            <p><strong>How to reach your savings goal faster:</strong> Every rupee already saved reduces the remaining gap and compounds over time. Increasing your monthly contribution by even 10–15% or parking your emergency fund in a high-yield savings account, recurring deposit, or liquid mutual fund can shave several months off your timeline. Use this planner to test different monthly contribution amounts before committing to a budget for a home down payment, vehicle purchase, wedding, or international trip.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this savings goal calculator</h2>

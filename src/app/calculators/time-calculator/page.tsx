@@ -45,7 +45,7 @@ function safeJson(value: object) {
 }
 
 export default function TimeCalculatorPage() {
-  const relatedTools = ["date-difference-calculator", "age-calculator", "percentage-calculator"]
+  const relatedTools = ["date-difference-calculator", "age-calculator", "percentage-calculator", "speed-calculator", "time-zone-converter"]
     .map((slug) => getTool(slug))
     .filter((related) => related !== undefined);
   const structuredData = {
@@ -114,6 +114,7 @@ export default function TimeCalculatorPage() {
               </table>
             </div>
             <div className="example-box"><span>MIDNIGHT CROSSING EXAMPLE</span><p>A night shift starting at 22:15 (10:15 PM) and ending at 06:45 (6:45 AM) spans 8 hours and 30 minutes (510 minutes).</p></div>
+            <p><strong>Why use a dedicated time calculator:</strong> Because time uses base-60 (60 seconds per minute, 60 minutes per hour) rather than base-100, standard calculators often cause errors when summing timesheets, flight durations, or video edits.</p>
           </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this time calculator</h2>

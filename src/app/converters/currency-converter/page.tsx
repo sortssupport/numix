@@ -96,6 +96,25 @@ export default function CurrencyConverterPage() {
               <p>100 USD to INR multiplies 100 by the USD→INR rate locally. The amount is never sent to Frankfurter — only the currency pair codes are requested.</p>
             </div>
           </section>
+          <section className="content-card" aria-labelledby="currency-table-heading">
+            <h2 id="currency-table-heading">Major INR Currency Reference Pairs</h2>
+            <p>Indicative reference pairs commonly converted against the Indian Rupee (INR). Live rates update automatically in your browser when online:</p>
+            <div className="table-scroll">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Currency Pair</th><th>Code</th><th>Common Travel / Remittance Amounts</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>US Dollar to INR</td><td>USD → INR</td><td>$1, $100, $1,000</td></tr>
+                  <tr><td>Euro to INR</td><td>EUR → INR</td><td>€1, €100, €1,000</td></tr>
+                  <tr><td>British Pound to INR</td><td>GBP → INR</td><td>£1, £100, £1,000</td></tr>
+                  <tr><td>UAE Dirham to INR</td><td>AED → INR</td><td>1 AED, 100 AED, 1,000 AED</td></tr>
+                  <tr><td>Singapore Dollar to INR</td><td>SGD → INR</td><td>S$1, S$100, S$1,000</td></tr>
+                  <tr><td>Japanese Yen to INR</td><td>JPY → INR</td><td>¥100, ¥10,000, ¥100,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
           <section className="content-card" aria-labelledby="howto-heading">
             <h2 id="howto-heading">How to use this currency converter</h2>
             <ol className="howto-list">
